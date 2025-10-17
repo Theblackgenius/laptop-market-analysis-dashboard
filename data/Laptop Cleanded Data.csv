@@ -1,0 +1,1244 @@
+"Company";"TypeName";"Inches";"ScreenResolution";"Cpu";"Ram";"Memory";"Gpu";"OpSys";"Weight";"Price"
+"Acer";"2 in 1 Convertible";11.6;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Celeron Dual Core N3350 2.0GHz";"4GB";"32GB Flash Storage";"Intel HD Graphics 500";"Windows 10";"1.25kg";18595.0
+"Acer";"2 in 1 Convertible";11.6;"IPS Panel Touchscreen 1366x768";"Intel Celeron Dual Core N3060 1.6GHz";"4GB";"32GB Flash Storage";"Intel HD Graphics 400";"Chrome OS";"1.25kg";20726.0
+"Acer";"2 in 1 Convertible";11.6;"IPS Panel Touchscreen 1366x768";"Intel Celeron Quad Core N3160 1.6GHz";"4GB";"32GB Flash Storage";"Intel HD Graphics 400";"Chrome OS";"1.25kg";20194.0
+"Acer";"2 in 1 Convertible";13.3;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i5 6200U 2.3GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.6kg";36710.0
+"Acer";"2 in 1 Convertible";13.3;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i5 8250U 1.6GHz";"1GB";"256GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.6kg";53227.0
+"Acer";"2 in 1 Convertible";13.3;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"256GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.5kg";45129.0
+"Acer";"2 in 1 Convertible";13.3;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i7 6500U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.6kg";42039.0
+"Acer";"2 in 1 Convertible";14.0;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i7 7Y75 1.3GHz";"8GB";"256GB SSD";"Intel HD Graphics 615";"Windows 10";"1.2kg";61219.0
+"Acer";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i5 7300HQ 2.5GHz";"16GB";"256GB SSD";"Nvidia GeForce GTX 1050 Ti";"Windows 10";"2.5kg";69211.0
+"Acer";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i5 7300HQ 2.5GHz";"8GB";"1TB HDD";"Nvidia GeForce GTX 1050";"Linux";"2.4kg";37776.0
+"Acer";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i5 7300HQ 2.5GHz";"8GB";"1TB HDD";"Nvidia GeForce GTX 1050";"Linux";"2.4kg";42518.0
+"Acer";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i5 7300HQ 2.5GHz";"8GB";"256GB SSD";"Nvidia GeForce GTX 1050";"Windows 10";"2.5kg";45075.0
+"Acer";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050";"Windows 10";"2.7kg";67133.0
+"Acer";"Gaming";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 6700HQ 2.6GHz";"16GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"4.2kg";103097.0
+"Acer";"Gaming";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"4.2kg";122491.0
+"Acer";"Gaming";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1070";"Windows 10";"4.2kg";138475.0
+"Acer";"Netbook";11.6;"1366x768";"Intel Celeron Dual Core 3205U 1.5GHz";"2GB";"32GB SSD";"Intel HD Graphics";"Chrome OS";"1.3kg";9271.0
+"Acer";"Netbook";11.6;"1366x768";"Intel Celeron Dual Core N3050 1.6GHz";"4GB";"32GB Flash Storage";"Intel HD Graphics";"Windows 10";"1.4kg";14333.0
+"Acer";"Netbook";11.6;"1366x768";"Intel Celeron Dual Core N3060 1.6GHz";"4GB";"128GB SSD";"Intel HD Graphics 400";"Windows 10";"1.4kg";23177.0
+"Acer";"Netbook";11.6;"IPS Panel 1366x768";"Intel Celeron Dual Core N3060 1.6GHz";"4GB";"32GB Flash Storage";"Intel HD Graphics 400";"Chrome OS";"1.25kg";15825.0
+"Acer";"Netbook";11.6;"IPS Panel 1366x768";"Intel Celeron Dual Core N3060 1.6GHz";"4GB";"32GB Flash Storage";"Intel HD Graphics 400";"Chrome OS";"1.35kg";18915.0
+"Acer";"Notebook";11.6;"1366x768";"Intel Pentium Quad Core N3710 1.6GHz";"4GB";"128GB Flash Storage";"Intel HD Graphics 405";"Windows 10";"1.4kg";25841.0
+"Acer";"Notebook";13.3;"1366x768";"Intel Core i5 6200U 2.3GHz";"4GB";"128GB SSD";"Intel HD Graphics 520";"Windows 10";"1.6kg";34899.0
+"Acer";"Notebook";14.0;"1366x768";"Intel Celeron Dual Core 3855U 1.6GHz";"4GB";"32GB Flash Storage";"Intel HD Graphics 510";"Chrome OS";"1.45kg";19980.0
+"Acer";"Notebook";14.0;"1366x768";"Intel Celeron Dual Core N3060 1.6GHz";"2GB";"32GB Flash Storage";"Intel HD Graphics 400";"Chrome OS";"1.68kg";17583.0
+"Acer";"Notebook";14.0;"1366x768";"Intel Celeron Dual Core N3060 1.6GHz";"4GB";"32GB Flash Storage";"Intel HD Graphics 400";"Chrome OS";"1.68kg";18595.0
+"Acer";"Notebook";14.0;"1366x768";"Intel Core i3 6006U 2GHz";"8GB";"1TB HDD";"Intel HD Graphics 520";"Windows 10";"2.1kg";20726.0
+"Acer";"Notebook";14.0;"1366x768";"Intel Pentium Quad Core N3710 1.6GHz";"4GB";"128GB Flash Storage";"Intel HD Graphics 405";"Windows 10";"1.6kg";18595.0
+"Acer";"Notebook";14.0;"Full HD 1920x1080";"Intel Celeron Quad Core N3450 1.1GHz";"4GB";"32GB Flash Storage";"Intel HD Graphics 500";"Windows 10";"1.6kg";17530.0
+"Acer";"Notebook";14.0;"IPS Panel Full HD 1920x1080";"Intel Core i3 7100U 2.4GHz";"4GB";"128GB SSD";"Intel HD Graphics 620";"Windows 10";"1.8kg";33887.0
+"Acer";"Notebook";14.0;"IPS Panel Full HD 1920x1080";"Intel Core i3 7100U 2.4GHz";"8GB";"128GB SSD";"Intel HD Graphics 620";"Windows 10";"1.5kg";32981.0
+"Acer";"Notebook";14.0;"IPS Panel Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.56kg";48059.0
+"Acer";"Notebook";15.6;"1366x768";"AMD A10-Series 9620P 2.5GHz";"8GB";"1TB HDD";"AMD Radeon RX 540";"Windows 10";"2.2kg";30850.0
+"Acer";"Notebook";15.6;"1366x768";"AMD A12-Series 9720P 2.7GHz";"8GB";"256GB SSD";"AMD Radeon RX 540";"Windows 10";"2.2kg";35112.0
+"Acer";"Notebook";15.6;"1366x768";"AMD A8-Series 7410 2.2GHz";"4GB";"500GB HDD";"AMD Radeon R5";"Windows 10";"2.4kg";20620.0
+"Acer";"Notebook";15.6;"1366x768";"AMD A8-Series 7410 2.2GHz";"8GB";"1TB HDD";"AMD Radeon R5";"Windows 10";"2.4kg";23923.0
+"Acer";"Notebook";15.6;"1366x768";"AMD A9-Series 9420 3GHz";"4GB";"128GB SSD";"AMD Radeon R5";"Windows 10";"2.1kg";22698.0
+"Acer";"Notebook";15.6;"1366x768";"AMD A9-Series 9420 3GHz";"4GB";"1TB HDD";"AMD Radeon R5";"Windows 10";"2.1kg";21046.0
+"Acer";"Notebook";15.6;"1366x768";"AMD A9-Series 9420 3GHz";"4GB";"256GB SSD";"AMD Radeon R5";"Windows 10";"2.1kg";24030.0
+"Acer";"Notebook";15.6;"1366x768";"AMD A9-Series 9420 3GHz";"4GB";"500GB HDD";"AMD Radeon R5";"Windows 10";"2.1kg";21312.0
+"Acer";"Notebook";15.6;"1366x768";"AMD A9-Series 9420 3GHz";"6GB";"1TB HDD";"AMD Radeon R5";"Windows 10";"2.1kg";21792.0
+"Acer";"Notebook";15.6;"1366x768";"Intel Celeron Dual Core 3205U 1.5GHz";"2GB";"16GB SSD";"Intel HD Graphics";"Chrome OS";"2.19kg";10603.0
+"Acer";"Notebook";15.6;"1366x768";"Intel Celeron Dual Core 3205U 1.5GHz";"4GB";"16GB SSD";"Intel HD Graphics";"Chrome OS";"2.20kg";11136.0
+"Acer";"Notebook";15.6;"1366x768";"Intel Celeron Dual Core N3060 1.6GHz";"4GB";"500GB HDD";"Intel HD Graphics 400";"Linux";"2.4kg";15398.0
+"Acer";"Notebook";15.6;"1366x768";"Intel Celeron Dual Core N3350 1.1GHz";"4GB";"1TB HDD";"Intel HD Graphics 500";"Windows 10";"2.1kg";18542.0
+"Acer";"Notebook";15.6;"1366x768";"Intel Celeron Dual Core N3350 2GHz";"4GB";"1TB HDD";"Intel HD Graphics 500";"Linux";"2.1kg";14493.0
+"Acer";"Notebook";15.6;"1366x768";"Intel Celeron Dual Core N3350 2GHz";"4GB";"500GB HDD";"Intel HD Graphics 500";"Windows 10";"2.1kg";17743.0
+"Acer";"Notebook";15.6;"1366x768";"Intel Core i3 6006U 2.0GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"Linux";"2.4kg";19277.0
+"Acer";"Notebook";15.6;"1366x768";"Intel Core i3 6006U 2GHz";"4GB";"128GB SSD";"Intel HD Graphics 520";"Linux";"2.1kg";21952.0
+"Acer";"Notebook";15.6;"1366x768";"Intel Core i3 6006U 2GHz";"4GB";"128GB SSD";"Intel HD Graphics 520";"Windows 10";"2.1kg";23923.0
+"Acer";"Notebook";15.6;"1366x768";"Intel Core i3 6006U 2GHz";"4GB";"1TB HDD";"Intel HD Graphics 520";"Linux";"2.1kg";20780.0
+"Acer";"Notebook";15.6;"1366x768";"Intel Core i3 6006U 2GHz";"4GB";"1TB HDD";"Intel HD Graphics 520";"Windows 10";"2.1kg";23817.0
+"Acer";"Notebook";15.6;"1366x768";"Intel Core i3 6006U 2GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"Windows 10";"2.4kg";21888.0
+"Acer";"Notebook";15.6;"1366x768";"Intel Core i3 6006U 2GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"Windows 10";"2.4kg";23976.0
+"Acer";"Notebook";15.6;"1366x768";"Intel Core i3 6006U 2GHz";"4GB";"500GB HDD";"Nvidia GeForce GTX 940MX";"Windows 10";"2.2kg";24989.0
+"Acer";"Notebook";15.6;"1366x768";"Intel Core i3 7100U 2.4GHz";"4GB";"1TB HDD";"Intel HD Graphics 620";"Windows 10";"2.4kg";20460.0
+"Acer";"Notebook";15.6;"1366x768";"Intel Core i3 7130U 2.7GHz";"4GB";"1TB HDD";"Intel HD Graphics 620";"Linux";"2.1kg";19554.0
+"Acer";"Notebook";15.6;"1366x768";"Intel Core i5 7200U 2.5GHz";"4GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"2.1kg";31915.0
+"Acer";"Notebook";15.6;"1366x768";"Intel Core i5 7200U 2.5GHz";"4GB";"500GB HDD";"Intel HD Graphics 620";"Linux";"2.4kg";23540.0
+"Acer";"Notebook";15.6;"1366x768";"Intel Core i5 7200U 2.5GHz";"4GB";"500GB HDD";"Intel HD Graphics 620";"Windows 10";"2.23kg";32981.0
+"Acer";"Notebook";15.6;"1366x768";"Intel Core i5 7200U 2.5GHz";"4GB";"500GB HDD";"Intel HD Graphics 620";"Windows 10";"2.4kg";29784.0
+"Acer";"Notebook";15.6;"1366x768";"Intel Core i5 7200U 2.5GHz";"6GB";"1TB HDD";"Intel HD Graphics 620";"Windows 10";"8.23kg";29251.0
+"Acer";"Notebook";15.6;"1366x768";"Intel Pentium Quad Core N4200 1.1GHz";"4GB";"1TB HDD";"Intel HD Graphics 505";"Linux";"2.1kg";15878.0
+"Acer";"Notebook";15.6;"1366x768";"Intel Pentium Quad Core N4200 1.1GHz";"4GB";"1TB HDD";"Intel HD Graphics 505";"Windows 10";"2.1kg";19368.0
+"Acer";"Notebook";15.6;"1366x768";"Intel Pentium Quad Core N4200 1.1GHz";"4GB";"500GB HDD";"Intel HD Graphics 505";"Windows 10";"2.4kg";20247.0
+"Acer";"Notebook";15.6;"Full HD 1920x1080";"AMD A8-Series 7410 2.2GHz";"8GB";"256GB SSD";"AMD Radeon R5";"Windows 10";"2.23kg";24989.0
+"Acer";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i3 6006U 2GHz";"4GB";"1TB HDD";"Nvidia GeForce 940MX";"Windows 10";"2.23kg";28985.0
+"Acer";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i3 7100U 2.4GHz";"4GB";"1TB HDD";"Intel HD Graphics 620";"Windows 10";"2.4kg";26587.0
+"Acer";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i3 7130U 2.7GHz";"4GB";"1TB HDD";"Nvidia GeForce MX130";"Windows 10";"2.2kg";28239.0
+"Acer";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i3 7130U 2.7GHz";"4GB";"256GB SSD";"Nvidia GeForce MX130";"Windows 10";"7.2kg";30477.0
+"Acer";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"12GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 950M";"Windows 10";"2.4kg";53760.0
+"Acer";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"4GB";"1TB HDD";"Nvidia GeForce 940MX";"Windows 10";"2.23kg";32821.0
+"Acer";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"4GB";"256GB SSD";"Nvidia GeForce 940MX";"Windows 10";"2.23kg";36817.0
+"Acer";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 950M";"Windows 10";"2.4kg";42571.0
+"Acer";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"4GB";"500GB HDD";"Nvidia GeForce 940MX";"Windows 10";"2.2kg";34046.0
+"Acer";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"1TB HDD";"Nvidia GeForce 940MX";"Windows 10";"2.23kg";39534.0
+"Acer";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Nvidia GeForce 940MX";"Windows 10";"2.2kg";44329.0
+"Acer";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"1TB HDD";"Nvidia GeForce GTX 1050";"Linux";"2.4kg";41506.0
+"Acer";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"1TB HDD";"Nvidia GeForce GTX 1050";"Linux";"2.4kg";45075.0
+"Acer";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"256GB SSD";"Nvidia GeForce GTX 1050";"Linux";"2.5kg";46834.0
+"Acer";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"256GB SSD";"Nvidia GeForce GTX 1050 Ti";"Linux";"2.5kg";52162.0
+"Acer";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"2GB";"1TB HDD";"Nvidia GeForce MX150";"Windows 10";"2.2kg";36710.0
+"Acer";"Notebook";15.6;"IPS Panel 1366x768";"Intel Core i5 8250U 1.6GHz";"12GB";"1TB HDD";"Nvidia GeForce MX130";"Windows 10";"2.2kg";36976.0
+"Acer";"Notebook";15.6;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i3 7100U 2.4GHz";"6GB";"1TB HDD";"Intel HD Graphics 620";"Windows 10";"2.1kg";25522.0
+"Acer";"Notebook";15.6;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i7 7500U 2.7GHz";"12GB";"1TB HDD";"Intel HD Graphics 620";"Windows 10";"2.15kg";35112.0
+"Acer";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Celeron Dual Core 3205U 1.5GHz";"4GB";"16GB Flash Storage";"Intel HD Graphics";"Chrome OS";"2.20kg";19128.0
+"Acer";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"4GB";"1TB HDD";"Nvidia GeForce MX150";"Windows 10";"2.2kg";32661.0
+"Acer";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"4GB";"256GB SSD";"Intel UHD Graphics 620";"Windows 10";"2.2kg";36337.0
+"Acer";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"1TB HDD";"Nvidia GeForce MX130";"Windows 10";"2.2kg";39694.0
+"Acer";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"256GB SSD";"Nvidia GeForce MX150";"Windows 10";"2.2kg";44809.0
+"Acer";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"256GB SSD";"Nvidia GeForce MX150";"Windows 10";"3kg";50670.0
+"Acer";"Notebook";17.3;"1600x900";"Intel Core i3 6006U 2.0GHz";"8GB";"1TB HDD";"Nvidia GeForce 940MX";"Windows 10";"3.3kg";33514.0
+"Acer";"Notebook";17.3;"1600x900";"Intel Core i3 6006U 2GHz";"4GB";"1TB HDD";"Nvidia GeForce 940MX";"Windows 10";"3.3kg";31862.0
+"Acer";"Notebook";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i3 7130U 2.7GHz";"4GB";"1TB HDD";"Nvidia GeForce MX130";"Windows 10";"3kg";34899.0
+"Acer";"Notebook";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i3 7130U 2.7GHz";"4GB";"256GB SSD";"Nvidia GeForce MX130";"Windows 10";"3kg";37403.0
+"Acer";"Notebook";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"4GB";"256GB SSD";"Nvidia GeForce MX150";"Windows 10";"3kg";42891.0
+"Acer";"Notebook";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"256GB SSD";"Nvidia GeForce MX150";"Windows 10";"3kg";45502.0
+"Acer";"Ultrabook";13.3;"IPS Panel Full HD 1920x1080";"Intel Core i5 7Y54 1.2GHz";"8GB";"256GB SSD";"Intel HD Graphics 615";"Windows 10";"1.12kg";52694.0
+"Acer";"Ultrabook";14.0;"IPS Panel Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel Graphics 620";"Windows 10";"1.8kg";48965.0
+"Acer";"Ultrabook";14.0;"IPS Panel Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"256GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.6kg";41026.0
+"Acer";"Ultrabook";14.0;"IPS Panel Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"256GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.6kg";47100.0
+"Apple";"Ultrabook";11.6;"1366x768";"Intel Core i5 1.6GHz";"4GB";"256GB Flash Storage";"Intel HD Graphics 6000";"Mac OS X";"1.08kg";51096.0
+"Apple";"Ultrabook";12.0;"IPS Panel Retina Display 2304x1440";"Intel Core i5 1.3GHz";"8GB";"512GB SSD";"Intel HD Graphics 615";"macOS";"0.92kg";80453.0
+"Apple";"Ultrabook";12.0;"IPS Panel Retina Display 2304x1440";"Intel Core M 1.1GHz";"8GB";"256GB Flash Storage";"Intel HD Graphics 515";"Mac OS X";"0.920kg";69264.0
+"Apple";"Ultrabook";12.0;"IPS Panel Retina Display 2304x1440";"Intel Core M 1.1GHz";"8GB";"256GB Flash Storage";"Intel HD Graphics 5300";"Mac OS X";"0.920kg";61965.0
+"Apple";"Ultrabook";12.0;"IPS Panel Retina Display 2304x1440";"Intel Core M 1.2GHz";"8GB";"512GB Flash Storage";"Intel HD Graphics 515";"Mac OS X";"0.920kg";68146.0
+"Apple";"Ultrabook";12.0;"IPS Panel Retina Display 2304x1440";"Intel Core M 1.2GHz";"8GB";"512GB Flash Storage";"Intel HD Graphics 5300";"Mac OS X";"0.920kg";62072.0
+"Apple";"Ultrabook";12.0;"IPS Panel Retina Display 2304x1440";"Intel Core M m3 1.2GHz";"8GB";"256GB SSD";"Intel HD Graphics 615";"macOS";"0.92kg";67261.0
+"Apple";"Ultrabook";13.3;"1440x900";"Intel Core i5 1.6GHz";"8GB";"128GB Flash Storage";"Intel HD Graphics 6000";"Mac OS X";"1.35kg";58555.0
+"Apple";"Ultrabook";13.3;"1440x900";"Intel Core i5 1.6GHz";"8GB";"256GB Flash Storage";"Intel HD Graphics 6000";"Mac OS X";"1.35kg";53174.0
+"Apple";"Ultrabook";13.3;"1440x900";"Intel Core i5 1.8GHz";"8GB";"128GB Flash Storage";"Intel HD Graphics 6000";"macOS";"1.34kg";47896.0
+"Apple";"Ultrabook";13.3;"1440x900";"Intel Core i5 1.8GHz";"8GB";"256GB Flash Storage";"Intel HD Graphics 6000";"macOS";"1.34kg";61736.0
+"Apple";"Ultrabook";13.3;"IPS Panel Retina Display 2560x1600";"Intel Core i5 2.0GHz";"8GB";"256GB SSD";"Intel Iris Graphics 540";"macOS";"1.37kg";75605.0
+"Apple";"Ultrabook";13.3;"IPS Panel Retina Display 2560x1600";"Intel Core i5 2.3GHz";"8GB";"128GB SSD";"Intel Iris Plus Graphics 640";"macOS";"1.37kg";71379.0
+"Apple";"Ultrabook";13.3;"IPS Panel Retina Display 2560x1600";"Intel Core i5 2.3GHz";"8GB";"256GB SSD";"Intel Iris Plus Graphics 640";"macOS";"1.37kg";80909.0
+"Apple";"Ultrabook";13.3;"IPS Panel Retina Display 2560x1600";"Intel Core i5 2.9GHz";"8GB";"512GB SSD";"Intel Iris Graphics 550";"macOS";"1.37kg";104371.0
+"Apple";"Ultrabook";13.3;"IPS Panel Retina Display 2560x1600";"Intel Core i5 3.1GHz";"8GB";"256GB SSD";"Intel Iris Plus Graphics 650";"macOS";"1.37kg";96096.0
+"Apple";"Ultrabook";13.3;"IPS Panel Retina Display 2560x1600";"Intel Core i5 3.1GHz";"8GB";"512GB SSD";"Intel Iris Plus Graphics 650";"macOS";"1.37kg";108692.0
+"Apple";"Ultrabook";15.4;"IPS Panel Retina Display 2880x1800";"Intel Core i7 2.2GHz";"16GB";"256GB Flash Storage";"Intel Iris Pro Graphics";"Mac OS X";"2.04kg";114018.0
+"Apple";"Ultrabook";15.4;"IPS Panel Retina Display 2880x1800";"Intel Core i7 2.7GHz";"16GB";"512GB SSD";"AMD Radeon Pro 455";"macOS";"1.83kg";135196.0
+"Apple";"Ultrabook";15.4;"IPS Panel Retina Display 2880x1800";"Intel Core i7 2.8GHz";"16GB";"256GB SSD";"AMD Radeon Pro 555";"macOS";"1.83kg";130002.0
+"Apple";"Ultrabook";15.4;"IPS Panel Retina Display 2880x1800";"Intel Core i7 2.9GHz";"16GB";"512GB SSD";"AMD Radeon Pro 560";"macOS";"1.83kg";152275.0
+"Asus";"2 in 1 Convertible";11.6;"Touchscreen 1366x768";"Intel Celeron Dual Core N3350 1.1GHz";"2GB";"32GB Flash Storage";"Intel HD Graphics 500";"Windows 10";"1.1kg";14652.0
+"Asus";"2 in 1 Convertible";11.6;"Touchscreen 1366x768";"Intel Celeron Dual Core N3350 1.1GHz";"4GB";"32GB Flash Storage";"Intel HD Graphics 500";"Windows 10";"1.5kg";19980.0
+"Asus";"2 in 1 Convertible";12.5;"Full HD / Touchscreen 1920x1080";"Intel Core M M3-6Y30 0.9GHz";"4GB";"64GB Flash Storage";"Intel HD Graphics 515";"Chrome OS";"1.2kg";35645.0
+"Asus";"2 in 1 Convertible";12.5;"Full HD 1920x1080";"Intel Core M M7-6Y75 1.2GHz";"8GB";"64GB Flash Storage";"Intel HD Graphics 515";"Chrome OS";"1.2kg";61752.0
+"Asus";"2 in 1 Convertible";13.3;"Full HD / Touchscreen 1920x1080";"Intel Core i5 7200U 2.5GHz";"6GB";"1TB HDD";"Intel HD Graphics 620";"Windows 10";"1.5kg";34047.0
+"Asus";"2 in 1 Convertible";13.3;"Full HD / Touchscreen 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.1kg";70064.0
+"Asus";"2 in 1 Convertible";13.3;"Full HD / Touchscreen 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"512GB SSD +  512GB SSD";"Intel UHD Graphics 620";"Windows 10";"4.1kg";79867.0
+"Asus";"2 in 1 Convertible";13.3;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.27kg";49444.0
+"Asus";"2 in 1 Convertible";13.3;"Touchscreen / Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.1kg";72355.0
+"Asus";"2 in 1 Convertible";15.6;"4K Ultra HD / Touchscreen 3840x2160";"Intel Core i7 7500U 2.7GHz";"16GB";"512GB SSD +  2TB HDD";"Nvidia GeForce GTX 950M";"Windows 10";"2.3kg";95851.0
+"Asus";"2 in 1 Convertible";15.6;"Full HD / Touchscreen 1920x1080";"Intel Core i7 7500U 2.7GHz";"12GB";"2TB HDD";"Nvidia GeForce 940MX";"Windows 10";"2.3kg";44702.0
+"Asus";"2 in 1 Convertible";15.6;"Full HD / Touchscreen 1920x1080";"Intel Core i7 7500U 2.7GHz";"12GB";"512GB SSD +  2TB HDD";"Nvidia GeForce GT 940MX";"Windows 10";"2.26kg";58555.0
+"Asus";"2 in 1 Convertible";15.6;"Touchscreen 1366x768";"Intel Core i5 7200U 2.5GHz";"8GB";"1TB HDD";"Intel HD Graphics 520";"Windows 10";"2.2kg";39374.0
+"Asus";"Gaming";15.6;"Full HD 1920x1080";"AMD FX 9830P 3GHz";"8GB";"1TB HDD";"AMD Radeon RX 560";"Windows 10";"2.45kg";37243.0
+"Asus";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i7 6700HQ 2.6GHz";"8GB";"1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"2.2kg";62285.0
+"Asus";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"2.1kg";101179.0
+"Asus";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050 Ti";"Windows 10";"2.5kg";95851.0
+"Asus";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1070";"Windows 10";"2.2kg";130483.0
+"Asus";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"24GB";"512GB SSD";"Nvidia GeForce GTX1080";"Windows 10";"2.24kg";158136.0
+"Asus";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050";"Windows 10";"1.99kg";71928.0
+"Asus";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050 Ti";"Windows 10";"2.5kg";67400.0
+"Asus";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX1060";"Windows 10";"2.24kg";71342.0
+"Asus";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"1TB HDD";"Nvidia GeForce GTX 1050";"Windows 10";"2.2kg";50563.0
+"Asus";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"256GB SSD";"Nvidia GeForce GTX 1050";"Windows 10";"2.5kg";53227.0
+"Asus";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i5 7300HQ 2.5GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"2.3kg";87859.0
+"Asus";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 6700HQ 2.6GHz";"16GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 960M";"Windows 10";"2.59kg";71342.0
+"Asus";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 6700HQ 2.6GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1070";"Windows 10";"2.34kg";123876.0
+"Asus";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 6700HQ 2.6GHz";"8GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 960M";"Windows 10";"2.591kg";48432.0
+"Asus";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"2.2kg";77203.0
+"Asus";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"2.3kg";88179.0
+"Asus";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"1TB HDD";"Nvidia GeForce GTX 1050 Ti";"No OS";"2.5kg";62285.0
+"Asus";"Gaming";17.3;"Full HD 1920x1080";"AMD Ryzen 1600 3.2GHz";"8GB";"256GB SSD +  1TB HDD";"AMD Radeon RX 580";"Windows 10";"3.2kg";90310.0
+"Asus";"Gaming";17.3;"Full HD 1920x1080";"AMD Ryzen 1700 3GHz";"16GB";"256GB SSD +  1TB HDD";"AMD Radeon RX 580";"Windows 10";"3.2kg";82531.0
+"Asus";"Gaming";17.3;"Full HD 1920x1080";"AMD Ryzen 1700 3GHz";"8GB";"256GB SSD +  1TB HDD";"AMD Radeon RX 580";"Windows 10";"3.2kg";69211.0
+"Asus";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i5 7300HQ 2.5GHz";"12GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050";"Windows 10";"2.2kg";72989.0
+"Asus";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i5 7300HQ 2.5GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050";"Windows 10";"3kg";49977.0
+"Asus";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 6700HQ 2.6GHz";"16GB";"512GB SSD +  1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"2.73kg";95851.0
+"Asus";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 6700HQ 2.6GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 960M";"Windows 10";"3.52kg";69930.0
+"Asus";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"12GB";"1TB HDD";"Nvidia GeForce GTX 1050 Ti";"Linux";"3kg";50563.0
+"Asus";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050";"Windows 10";"2.9kg";74965.0
+"Asus";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050";"Windows 10";"2.9kg";81466.0
+"Asus";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050 Ti";"Windows 10";"2.99kg";93187.0
+"Asus";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050 Ti";"Windows 10";"3kg";84769.0
+"Asus";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"2.73kg";109219.0
+"Asus";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"2.9kg";103843.0
+"Asus";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1070";"Windows 10";"2.9kg";113061.0
+"Asus";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1070";"Windows 10";"2.9kg";128885.0
+"Asus";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 980M";"Windows 10";"4.3kg";95851.0
+"Asus";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX1050 Ti";"Windows 10";"3kg";80134.0
+"Asus";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050";"Windows 10";"3kg";62232.0
+"Asus";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"1TB HDD";"Nvidia GeForce GTX 1050";"Windows 10";"3kg";55358.0
+"Asus";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"1TB HDD";"Nvidia GeForce GTX 1050";"Windows 10";"3kg";63244.0
+"Asus";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 7820HK 2.9GHz";"16GB";"256GB SSD";"Nvidia GeForce GTX 1080";"Windows 10";"3.6kg";159787.0
+"Asus";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 7820HK 2.9GHz";"32GB";"512GB SSD +  1TB HDD";"Nvidia GeForce GTX 1080";"Windows 10";"4.7kg";207260.0
+"Asus";"Gaming";17.3;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i7 6700HQ 2.6GHz";"24GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 965M";"Windows 10";"4.33kg";67613.0
+"Asus";"Gaming";17.3;"IPS Panel Full HD 1920x1080";"AMD Ryzen 1700 3GHz";"16GB";"256GB SSD +  1TB HDD";"AMD Radeon RX 580";"Windows 10";"3.25kg";117163.0
+"Asus";"Gaming";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i5 7300HQ 2.5GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"2.73kg";94306.0
+"Asus";"Gaming";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 6700HQ 2.6GHz";"16GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 970M";"Windows 10";"4.0kg";101232.0
+"Asus";"Gaming";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 6700HQ 2.6GHz";"16GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 980M";"Windows 10";"4.3kg";122491.0
+"Asus";"Gaming";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 6700HQ 2.6GHz";"16GB";"1TB HDD";"Nvidia GeForce GTX 965M";"No OS";"4kg";53174.0
+"Asus";"Gaming";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 6700HQ 2.6GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1070";"Windows 10";"4.3kg";125208.0
+"Asus";"Gaming";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 6700HQ 2.6GHz";"16GB";"512GB SSD +  1TB HDD";"Nvidia GeForce GTX 980M";"Windows 10";"4.3kg";114552.0
+"Asus";"Gaming";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 6820HK 2.7GHz";"32GB";"256GB SSD +  256GB SSD";"Nvidia GeForce GTX 980M";"Windows 10";"3.58kg";68146.0
+"Asus";"Gaming";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 6820HK 2.7GHz";"32GB";"512GB SSD";"Nvidia GeForce GTX 1080";"Windows 10";"3.8kg";149131.0
+"Asus";"Gaming";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 6820HK 2.7GHz";"64GB";"1TB SSD";"Nvidia GeForce GTX 980 ";"Windows 10";"3.58kg";211788.0
+"Asus";"Gaming";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"2.7kg";85195.0
+"Asus";"Netbook";11.6;"1366x768";"Intel Celeron Dual Core N3060 1.6GHz";"4GB";"16GB Flash Storage";"Intel HD Graphics 400";"Chrome OS";"1.2kg";15340.0
+"Asus";"Netbook";11.6;"1366x768";"Intel Celeron Dual Core N3350 1.1GHz";"2GB";"32GB Flash Storage";"Intel HD Graphics 500";"Windows 10";"1.1kg";13054.0
+"Asus";"Netbook";11.6;"1366x768";"Intel Celeron Dual Core N3350 1.1GHz";"4GB";"64GB Flash Storage";"Intel HD Graphics 500";"Windows 10 S";"1.2kg";18116.0
+"Asus";"Notebook";13.3;"Quad HD+ 3200x1800";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.4kg";61272.0
+"Asus";"Notebook";14.0;"1366x768";"AMD E-Series 6110 1.5GHz";"4GB";"64GB SSD";"AMD Radeon R2";"Windows 10 S";"1.65kg";14812.0
+"Asus";"Notebook";14.0;"1366x768";"AMD E-Series E2-6110 1.5GHz";"2GB";"32GB Flash Storage";"AMD Radeon R2";"Windows 10";"1.65kg";10603.0
+"Asus";"Notebook";14.0;"1366x768";"Intel Celeron Dual Core N3350 1.1GHz";"4GB";"32GB Flash Storage";"Intel HD Graphics 500";"Windows 10";"1.5kg";14812.0
+"Asus";"Notebook";14.0;"1366x768";"Intel Celeron Dual Core N3350 1.1GHz";"4GB";"32GB Flash Storage";"Intel HD Graphics 500";"Windows 10";"1.5kg";15239.0
+"Asus";"Notebook";14.0;"1366x768";"Intel Celeron Dual Core N3350 1.1GHz";"4GB";"32GB Flash Storage";"Intel HD Graphics 500";"Windows 10";"1.63kg";15931.0
+"Asus";"Notebook";14.0;"1366x768";"Intel Core i3 7100U 2.4GHz";"4GB";"128GB SSD";"Intel HD Graphics 620";"Windows 10";"1.3kg";27120.0
+"Asus";"Notebook";14.0;"Full HD 1920x1080";"Intel Celeron Dual Core N3350 1.1GHz";"4GB";"32GB Flash Storage";"Intel HD Graphics 500";"Windows 10";"1.5kg";15878.0
+"Asus";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i3 7100U 2.4GHz";"4GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"2kg";40973.0
+"Asus";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"2kg";50350.0
+"Asus";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"256GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.4kg";50137.0
+"Asus";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"2kg";58289.0
+"Asus";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD +  1TB HDD";"Intel HD Graphics 620";"Windows 10";"2kg";71076.0
+"Asus";"Notebook";14.1;"1366x768";"Intel Celeron Dual Core N3350 1.1GHz";"4GB";"32GB Flash Storage";"Intel HD Graphics 500";"Windows 10";"1.65kg";18542.0
+"Asus";"Notebook";15.6;"1366x768";"AMD A9-Series 9420 3GHz";"4GB";"1TB HDD";"AMD Radeon R5 M420";"Windows 10";"1.68kg";24989.0
+"Asus";"Notebook";15.6;"1366x768";"AMD A9-Series 9420 3GHz";"4GB";"1TB HDD";"AMD Radeon R5 M420";"Windows 10";"2.03kg";21472.0
+"Asus";"Notebook";15.6;"1366x768";"AMD E-Series 7110 1.8GHz";"4GB";"500GB HDD";"AMD Radeon R2 Graphics";"Windows 10";"2kg";18595.0
+"Asus";"Notebook";15.6;"1366x768";"Intel Celeron Dual Core N3050 1.6GHz";"4GB";"500GB HDD";"Intel HD Graphics";"Windows 10";"2.2kg";19661.0
+"Asus";"Notebook";15.6;"1366x768";"Intel Celeron Dual Core N3350 1.1GHz";"4GB";"128GB SSD";"Intel HD Graphics 500";"Windows 10";"1.86kg";22325.0
+"Asus";"Notebook";15.6;"1366x768";"Intel Celeron Dual Core N3350 1.1GHz";"4GB";"1TB HDD";"Intel HD Graphics 500";"Linux";"2kg";14652.0
+"Asus";"Notebook";15.6;"1366x768";"Intel Celeron Dual Core N3350 1.1GHz";"4GB";"1TB HDD";"Intel HD Graphics 500";"Windows 10";"2kg";18062.0
+"Asus";"Notebook";15.6;"1366x768";"Intel Celeron Dual Core N3350 1.1GHz";"4GB";"500GB HDD";"Intel HD Graphics 500";"Linux";"2kg";11935.0
+"Asus";"Notebook";15.6;"1366x768";"Intel Celeron Dual Core N3350 1.1GHz";"8GB";"1TB HDD";"Intel HD Graphics 500";"Windows 10";"2kg";21259.0
+"Asus";"Notebook";15.6;"1366x768";"Intel Core i3 7100U 2.4GHz";"4GB";"1TB HDD";"Intel HD Graphics 620";"Windows 10";"2.37kg";21259.0
+"Asus";"Notebook";15.6;"1366x768";"Intel Core i3 7100U 2.4GHz";"4GB";"1TB HDD";"Intel HD Graphics 620";"Windows 10";"2kg";23177.0
+"Asus";"Notebook";15.6;"1366x768";"Intel Core i5 6300HQ 2.3GHz";"4GB";"1TB HDD";"Nvidia GeForce GTX 950M";"No OS";"2.45kg";30850.0
+"Asus";"Notebook";15.6;"1366x768";"Intel Core i5 7200U 2.5GHz";"4GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"2kg";31233.0
+"Asus";"Notebook";15.6;"1366x768";"Intel Core i5 7200U 2.5GHz";"8GB";"1TB HDD";"Nvidia GeForce 940MX";"Linux";"2.3kg";27865.0
+"Asus";"Notebook";15.6;"1366x768";"Intel Core i7 6500U 2.5GHz";"4GB";"500GB HDD";"Nvidia GeForce 920M";"Windows 10";"2.2kg";38379.0
+"Asus";"Notebook";15.6;"1366x768";"Intel Core i7 7500U 2.7GHz";"4GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"2.37kg";45283.0
+"Asus";"Notebook";15.6;"1366x768";"Intel Pentium Quad Core N3710 1.6GHz";"4GB";"1TB HDD";"Intel HD Graphics 405";"Windows 10";"2.65kg";16464.0
+"Asus";"Notebook";15.6;"1366x768";"Intel Pentium Quad Core N4200 1.1GHz";"4GB";"1TB HDD";"Intel HD Graphics 505";"Linux";"2kg";21259.0
+"Asus";"Notebook";15.6;"1366x768";"Intel Pentium Quad Core N4200 1.1GHz";"4GB";"1TB HDD";"Intel HD Graphics 505";"Windows 10";"2kg";23923.0
+"Asus";"Notebook";15.6;"1366x768";"Intel Pentium Quad Core N4200 1.1GHz";"4GB";"500GB HDD";"Intel HD Graphics 500";"Windows 10";"2kg";16198.0
+"Asus";"Notebook";15.6;"1920x1080";"Intel Pentium Dual Core N4200 1.1GHz";"8GB";"128GB SSD";"Intel HD Graphics 505";"Windows 10";"2kg";31004.0
+"Asus";"Notebook";15.6;"Full HD 1920x1080";"AMD A10-Series A10-9620P 2.5GHz";"4GB";"128GB SSD +  1TB HDD";"AMD Radeon R5 M430";"Windows 10";"2.2kg";30636.0
+"Asus";"Notebook";15.6;"Full HD 1920x1080";"Intel Celeron Dual Core N3350 1.1GHz";"4GB";"1TB HDD";"Intel HD Graphics 500";"Windows 10";"2kg";18329.0
+"Asus";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i3 6006U 2GHz";"4GB";"1TB HDD";"Intel HD Graphics 620";"Linux";"2kg";20726.0
+"Asus";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i3 6006U 2GHz";"4GB";"256GB SSD";"Intel HD Graphics 520";"Linux";"2kg";22112.0
+"Asus";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i3 7100U 2.4GHz";"6GB";"256GB SSD";"Nvidia GeForce 920M";"Windows 10";"2kg";30743.0
+"Asus";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"4GB";"1TB HDD";"Nvidia GeForce 920";"Linux";"2.1kg";27653.0
+"Asus";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"4GB";"256GB SSD";"Intel HD Graphics 620";"Linux";"2kg";29784.0
+"Asus";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"128GB HDD";"Intel HD Graphics 620";"Windows 10";"2.3kg";31436.0
+"Asus";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"1TB HDD";"Intel HD Graphics 620";"Windows 10";"2.37kg";39907.0
+"Asus";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"2.37kg";58555.0
+"Asus";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Nvidia GeForce 920MX ";"Windows 10";"2kg";40973.0
+"Asus";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7300HQ 2.5GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050";"Windows 10";"2.5kg";44702.0
+"Asus";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7300HQ 2.5GHz";"8GB";"1TB HDD";"Nvidia GeForce GTX 1050";"Windows 10";"1.99kg";48305.0
+"Asus";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD +  1TB HDD";"Intel HD Graphics 620";"Windows 10";"2kg";65215.0
+"Asus";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"2.2kg";93187.0
+"Asus";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"256GB SSD";"Nvidia GeForce 940MX";"Windows 10";"1.7kg";59568.0
+"Asus";"Notebook";15.6;"IPS Panel 4K Ultra HD 3840x2160";"Intel Core i7 6700HQ 2.6GHz";"12GB";"128GB SSD +  1TB HDD";"Intel HD Graphics 530";"Windows 10";"2.06kg";69211.0
+"Asus";"Notebook";15.6;"IPS Panel 4K Ultra HD 3840x2160";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 960M";"Windows 10";"2kg";69211.0
+"Asus";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Nvidia GeForce GTX 930MX";"Windows 10";"2.3kg";41932.0
+"Asus";"Notebook";17.3;"1366x768";"Intel Pentium Quad Core N4200 1.1GHz";"4GB";"1TB HDD";"Nvidia GeForce 920MX";"Windows 10";"2.8kg";24829.0
+"Asus";"Notebook";17.3;"1366x768";"Intel Pentium Quad Core N4200 1.1GHz";"4GB";"1TB HDD";"Nvidia GeForce 920MX";"Windows 10";"2.8kg";25060.0
+"Asus";"Notebook";17.3;"1600x900";"Intel Pentium Quad Core N3710 1.6GHz";"4GB";"1TB HDD";"Nvidia GeForce 920MX";"Windows 10";"2.8kg";28239.0
+"Asus";"Notebook";17.3;"Full HD 1920x1080";"Intel Core i3 6006U 2GHz";"4GB";"1TB HDD";"Nvidia GeForce 920MX";"Windows 10";"2kg";30050.0
+"Asus";"Notebook";17.3;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD +  500GB HDD";"Nvidia GeForce GTX 950M";"Windows 10";"2.69kg";47473.0
+"Asus";"Notebook";17.3;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 950M";"No OS";"2.69kg";47366.0
+"Asus";"Notebook";17.3;"Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce 150MX";"Windows 10";"2.1kg";61006.0
+"Asus";"Notebook";35.6;"Full HD 1920x1080";"Intel Core i3 7100U 2.4GHz";"8GB";"1TB HDD";"Nvidia GeForce 940MX";"Linux";"2.3kg";31809.0
+"Asus";"Ultrabook";12.5;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"16GB";"512GB SSD";"Intel HD Graphics 620";"Windows 10";"0.91kg";103896.0
+"Asus";"Ultrabook";13.3;"Full HD / Touchscreen 1920x1080";"Intel Core i7 7500U 2.7GHz";"16GB";"512GB SSD";"Intel HD Graphics 620";"Windows 10";"1.1kg";93182.0
+"Asus";"Ultrabook";13.3;"Full HD 1920x1080";"Intel Core i7 6500U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.45kg";68199.0
+"Asus";"Ultrabook";13.3;"IPS Panel Full HD 1920x1080";"Intel Core i5 6200U 2.3GHz";"8GB";"512GB SSD";"Nvidia GeForce 940M";"Windows 10";"1.45kg";54666.0
+"Asus";"Ultrabook";13.3;"IPS Panel Full HD 1920x1080";"Intel Core M 6Y30 0.9GHz";"8GB";"512GB SSD";"Intel HD Graphics 515";"Windows 10";"1.2kg";38842.0
+"Asus";"Ultrabook";13.3;"IPS Panel Quad HD+ 3200x1800";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.2kg";60154.0
+"Asus";"Ultrabook";14.0;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.1kg";60473.0
+"Asus";"Ultrabook";14.0;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"16GB";"512GB SSD";"Intel HD Graphics 620";"Windows 10";"11.1kg";101232.0
+"Asus";"Ultrabook";14.0;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.25kg";55891.0
+"Asus";"Ultrabook";14.0;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"512GB SSD";"Intel HD Graphics 620";"Windows 10";"1.10kg";99794.0
+"Asus";"Ultrabook";14.0;"Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"16GB";"512GB SSD";"Nvidia GeForce MX150";"Windows 10";"1.3kg";79654.0
+"Asus";"Ultrabook";14.0;"Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"256GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.25kg";58555.0
+"Asus";"Ultrabook";14.0;"IPS Panel Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Nvidia GeForce 940MX";"Windows 10";"1.3kg";63564.0
+"Asus";"Ultrabook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Nvidia GeForce 940MX";"Windows 10";"1.7kg";52055.0
+"Asus";"Ultrabook";15.6;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"16GB";"512GB SSD";"Nvidia GeForce 940MX";"Windows 10";"1.63kg";78216.0
+"Asus";"Ultrabook";15.6;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Nvidia GeForce 940MX";"Windows 10";"1.7kg";55939.0
+"Asus";"Ultrabook";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"512GB SSD";"Nvidia GeForce GTX 1050 Ti";"Windows 10";"1.8kg";105655.0
+"Asus";"Ultrabook";15.6;"Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce MX150";"Windows 10";"1.5kg";67240.0
+"Chuwi";"Notebook";12.3;"IPS Panel Retina Display 2736x1824";"Intel Celeron Quad Core N3450 1.1GHz";"6GB";"64GB Flash Storage";"Intel HD Graphics 500";"Windows 10";"1.4kg";23923.0
+"Chuwi";"Notebook";15.6;"Full HD 1920x1080";"Intel Atom x5-Z8300 1.44GHz";"4GB";"64GB Flash Storage";"Intel HD Graphics";"Windows 10";"1.89kg";13054.0
+"Chuwi";"Notebook";15.6;"Full HD 1920x1080";"Intel Atom x5-Z8350 1.44GHz";"4GB";"64GB Flash Storage";"Intel HD Graphics";"Windows 10";"1.89kg";13262.0
+"Dell";"2 in 1 Convertible";11.6;"Touchscreen 1366x768";"Intel Pentium Quad Core N3710 1.6GHz";"4GB";"500GB HDD";"Intel HD Graphics 405";"Windows 10";"1.47kg";25522.0
+"Dell";"2 in 1 Convertible";12.5;"Full HD / Touchscreen 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.34kg";88978.0
+"Dell";"2 in 1 Convertible";13.3;"Full HD / Touchscreen 1920x1080";"Intel Core i3 7100U 2.4GHz";"4GB";"1TB HDD";"Intel HD Graphics 620";"Windows 10";"1.71kg";34579.0
+"Dell";"2 in 1 Convertible";13.3;"Full HD / Touchscreen 1920x1080";"Intel Core i5 7Y54 1.2GHz";"8GB";"256GB SSD";"Intel HD Graphics 615";"Windows 10";"1.24kg";101179.0
+"Dell";"2 in 1 Convertible";13.3;"Full HD / Touchscreen 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"1TB HDD";"Intel UHD Graphics 620";"Windows 10";"1.55kg";35112.0
+"Dell";"2 in 1 Convertible";13.3;"Full HD / Touchscreen 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"256GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.62kg";43637.0
+"Dell";"2 in 1 Convertible";13.3;"Full HD / Touchscreen 1920x1080";"Intel Core i7 6500U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.62kg";42518.0
+"Dell";"2 in 1 Convertible";13.3;"Full HD / Touchscreen 1920x1080";"Intel Core i7 7Y75 1.3GHz";"16GB";"256GB SSD";"Intel HD Graphics 615";"Windows 10";"1.22kg";87859.0
+"Dell";"2 in 1 Convertible";13.3;"Full HD / Touchscreen 1920x1080";"Intel Core i7 8550U 1.8GHz";"16GB";"512GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.62kg";68146.0
+"Dell";"2 in 1 Convertible";13.3;"Full HD / Touchscreen 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"256GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.62kg";46301.0
+"Dell";"2 in 1 Convertible";13.3;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.6kg";63883.0
+"Dell";"2 in 1 Convertible";13.3;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i7 7500U 2.7GHz";"12GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.6kg";69211.0
+"Dell";"2 in 1 Convertible";13.3;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"1TB HDD";"Intel UHD Graphics 620";"Windows 10";"1.62kg";44702.0
+"Dell";"2 in 1 Convertible";13.3;"Quad HD+ / Touchscreen 3200x1800";"Intel Core i5 7Y54 1.2GHz";"8GB";"256GB SSD";"Intel HD Graphics 615";"Windows 10";"1.24kg";96597.0
+"Dell";"2 in 1 Convertible";13.3;"Quad HD+ / Touchscreen 3200x1800";"Intel Core i7 7Y75 1.3GHz";"16GB";"512GB SSD";"Intel HD Graphics 615";"Windows 10";"1.22kg";101179.0
+"Dell";"2 in 1 Convertible";13.3;"Quad HD+ / Touchscreen 3200x1800";"Intel Core i7 7Y75 1.3GHz";"8GB";"512GB SSD";"Intel HD Graphics 615";"Windows 10";"1.24kg";107258.0
+"Dell";"2 in 1 Convertible";15.0;"Full HD / Touchscreen 1920x1080";"Intel Core i3 7100U 2.4GHz";"4GB";"500GB HDD";"Intel HD Graphics 620";"Windows 10";"2.08kg";27120.0
+"Dell";"2 in 1 Convertible";15.6;"Full HD / Touchscreen 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"256GB SSD";"Intel UHD Graphics 620";"Windows 10";"2.67kg";42571.0
+"Dell";"2 in 1 Convertible";15.6;"Full HD / Touchscreen 1920x1080";"Intel Core i7 7500U 2.7GHz";"16GB";"512GB SSD";"Intel HD Graphics 620";"Windows 10";"2.09kg";62818.0
+"Dell";"2 in 1 Convertible";15.6;"Full HD / Touchscreen 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"256GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.56kg";55891.0
+"Dell";"2 in 1 Convertible";15.6;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i3 6100U 2.3GHz";"4GB";"1TB HDD";"Intel HD Graphics 520";"Windows 10";"2.08kg";42411.0
+"Dell";"2 in 1 Convertible";15.6;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"2.191kg";53227.0
+"Dell";"2 in 1 Convertible";15.6;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i5 7200U 2.7GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"2.3kg";58289.0
+"Dell";"2 in 1 Convertible";15.6;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i7 7500U 2.7GHz";"12GB";"512GB SSD";"Intel HD Graphics 620";"Windows 10";"2.19kg";69211.0
+"Dell";"2 in 1 Convertible";15.6;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"1TB HDD";"Intel UHD Graphics 620";"Windows 10";"2.08kg";43637.0
+"Dell";"2 in 1 Convertible";17.3;"Full HD / Touchscreen 1920x1080";"Intel Core i5 8250U 1.6GHz";"12GB";"1TB HDD";"Nvidia GeForce 150MX";"Windows 10";"2.77kg";53227.0
+"Dell";"2 in 1 Convertible";17.3;"Full HD / Touchscreen 1920x1080";"Intel Core i7 7500U 2.7GHz";"16GB";"512GB SSD";"Nvidia GeForce 940MX";"Windows 10";"2.77kg";95851.0
+"Dell";"2 in 1 Convertible";31.6;"Touchscreen 1366x768";"Intel Core M 7Y30 1.0GHz";"4GB";"128GB SSD";"Intel HD Graphics 615";"Windows 10";"1.39kg";32128.0
+"Dell";"Gaming";15.6;"4K Ultra HD 3840x2160";"Intel Core i7 6700HQ 2.6GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 970M";"Windows 10";"3.21kg";70810.0
+"Dell";"Gaming";15.6;"4K Ultra HD 3840x2160";"Intel Core i7 7700HQ 2.8GHz";"16GB";"512GB SSD";"Nvidia GeForce GTX 1050 Ti";"Windows 10";"2.62kg";89458.0
+"Dell";"Gaming";15.6;"4K Ultra HD 3840x2160";"Intel Core i7 7700HQ 2.8GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050 Ti";"Windows 10";"2.62kg";79814.0
+"Dell";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i5 7300HQ 2.5GHz";"16GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"3.21kg";109278.0
+"Dell";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i5 7300HQ 2.5GHz";"8GB";"1.0TB Hybrid";"Nvidia GeForce GTX 1050";"Windows 10";"2.65kg";50563.0
+"Dell";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i5 7300HQ 2.5GHz";"8GB";"1TB HDD";"Nvidia GeForce GTX 1050";"Windows 10";"2.56kg";43637.0
+"Dell";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i5 7300HQ 2.5GHz";"8GB";"1TB HDD";"Nvidia GeForce GTX 1050";"Windows 10";"2.65kg";53227.0
+"Dell";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i5 7300HQ 2.5GHz";"8GB";"256GB SSD";"Nvidia GeForce GTX 1050";"Windows 10";"2.56kg";46834.0
+"Dell";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i5 7300HQ 2.5GHz";"8GB";"256GB SSD";"Nvidia GeForce GTX 1050";"Windows 10";"2.62kg";52481.0
+"Dell";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i5 7300HQ 2.5GHz";"8GB";"256GB SSD";"Nvidia GeForce GTX 1060";"Windows 10";"2.65kg";63670.0
+"Dell";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i7 6700HQ 2.6GHz";"16GB";"1TB HDD";"Nvidia GeForce GTX 960<U+039C>";"Windows 10";"2.59kg";46834.0
+"Dell";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050 Ti";"Windows 10";"2.6kg";71875.0
+"Dell";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050 Ti";"Windows 10";"2.62kg";78802.0
+"Dell";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1070";"Windows 10";"3.21kg";147833.0
+"Dell";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"512GB SSD";"Nvidia GeForce GTX 1050";"Windows 10";"2.56kg";66561.0
+"Dell";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"1.0TB Hybrid";"Nvidia GeForce GTX 1050";"Windows 10";"2.62kg";47899.0
+"Dell";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050";"Windows 10";"2.56kg";56503.0
+"Dell";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"1TB HDD";"Nvidia GeForce GTX 1050";"Windows 10";"2.62kg";58555.0
+"Dell";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"1TB HDD";"Nvidia GeForce GTX 1050Ti";"Linux";"2.62kg";49498.0
+"Dell";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"1TB HDD";"Nvidia GeForce GTX 1050Ti";"Windows 10";"2.62kg";63883.0
+"Dell";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i7 7820HK 2.9GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1070";"Windows 10";"3.49kg";149917.0
+"Dell";"Gaming";15.6;"IPS Panel 4K Ultra HD 3840x2160";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1070";"Windows 10";"4.42kg";152860.0
+"Dell";"Gaming";15.6;"IPS Panel 4K Ultra HD 3840x2160";"Intel Core i7 7700HQ 2.8GHz";"16GB";"512GB SSD +  1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"2.65kg";98302.0
+"Dell";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050 Ti";"Windows 10";"2.65kg";71875.0
+"Dell";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"2.65kg";79867.0
+"Dell";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050 Ti";"Windows 10";"2.62kg";61752.0
+"Dell";"Gaming";15.6;"IPS Panel Touchscreen / 4K Ultra HD 3840x2160";"Intel Core i7 6700HQ 2.6GHz";"16GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 960M";"Windows 10";"2.72kg";58555.0
+"Dell";"Gaming";17.3;"2560x1440";"Intel Core i7 6820HK 2.7GHz";"16GB";"512GB SSD +  1TB HDD";"Nvidia GeForce GTX 1080";"Windows 10";"4.36kg";146947.0
+"Dell";"Gaming";17.3;"4K Ultra HD 3840x2160";"Intel Core i7 7700HQ 2.8GHz";"32GB";"1TB SSD +  1TB HDD";"Nvidia GeForce GTX 1070";"Windows 10";"4.36kg";194973.0
+"Dell";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 6700HQ 2.6GHz";"32GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1070";"Windows 10";"4.42kg";149184.0
+"Dell";"Gaming";17.3;"IPS Panel 4K Ultra HD 3840x2160";"Intel Core i7 7700HQ 2.8GHz";"16GB";"512GB SSD +  1TB HDD";"Nvidia GeForce GTX 1070";"Windows 10";"4.36kg";168046.0
+"Dell";"Gaming";17.3;"IPS Panel 4K Ultra HD 3840x2160";"Intel Core i7 7700HQ 2.8GHz";"32GB";"512GB SSD +  1TB HDD";"Nvidia GeForce GTX 1070";"Windows 10";"4.42kg";167692.0
+"Dell";"Gaming";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"4.36kg";133468.0
+"Dell";"Gaming";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1070";"Windows 10";"4.42kg";160521.0
+"Dell";"Gaming";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"4.42kg";130874.0
+"Dell";"Gaming";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1070";"Windows 10";"4.42kg";143803.0
+"Dell";"Gaming";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"32GB";"1TB SSD +  1TB HDD";"Nvidia GeForce GTX 1070M";"Windows 10";"4.42kg";191212.0
+"Dell";"Gaming";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"32GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1070";"Windows 10";"4.42kg";167779.0
+"Dell";"Gaming";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"32GB";"512GB SSD +  1TB HDD";"Nvidia GeForce GTX 1070";"Windows 10";"4.42kg";163724.0
+"Dell";"Gaming";27.3;"IPS Panel 2560x1440";"Intel Core i7 7820HK 2.9GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1070";"Windows 10";"4.42kg";149131.0
+"Dell";"Netbook";11.6;"1366x768";"Intel Celeron Dual Core N3060 1.6GHz";"4GB";"16GB Flash Storage";"Intel HD Graphics 400";"Chrome OS";"1.26kg";15718.0
+"Dell";"Netbook";11.6;"1366x768";"Intel Pentium Quad Core N4200 1.1GHz";"4GB";"128GB SSD";"Intel HD Graphics 505";"Windows 10";"1.63kg";39641.0
+"Dell";"Notebook";13.3;"1366x768";"Intel Core i3 6006U 2GHz";"4GB";"128GB SSD";"Intel HD Graphics 520";"Windows 10";"1.65kg";36710.0
+"Dell";"Notebook";13.3;"1366x768";"Intel Core i3 6006U 2GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"Windows 10";"1.65kg";45235.0
+"Dell";"Notebook";13.3;"Full HD / Touchscreen 1920x1080";"Intel Core i5 6200U 2.3GHz";"8GB";"1TB HDD";"Intel HD Graphics 520";"Windows 10";"1.62kg";34579.0
+"Dell";"Notebook";14.0;"1366x768";"Intel Core i3 6006U 2GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"Windows 10";"1.76kg";31169.0
+"Dell";"Notebook";14.0;"1366x768";"Intel Core i3 6100U 2.3GHz";"8GB";"128GB SSD";"Intel HD Graphics 520";"Windows 10";"1.79kg";39428.0
+"Dell";"Notebook";14.0;"1366x768";"Intel Core i5 6200U 2.3GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"Windows 10";"1.76kg";40227.0
+"Dell";"Notebook";14.0;"1366x768";"Intel Core i5 7200U 2.5GHz";"4GB";"500GB HDD";"Intel HD Graphics 620";"Windows 10";"1.6kg";46620.0
+"Dell";"Notebook";14.0;"1366x768";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.6kg";60032.0
+"Dell";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i3 6006U 2GHz";"4GB";"128GB SSD";"Intel HD Graphics 520";"Windows 10";"1.6kg";39208.0
+"Dell";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i5 6300U 2.4GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.56kg";65482.0
+"Dell";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"128GB SSD";"Intel HD Graphics 620 ";"Windows 10";"1.6kg";59621.0
+"Dell";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.6kg";45768.0
+"Dell";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i5 7300U 2.6GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.36kg";76031.0
+"Dell";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i5 7300U 2.6GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.64kg";68185.0
+"Dell";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i5 7440HQ 2.8GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.6kg";64203.0
+"Dell";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i5 7440HQ 2.8GHz";"8GB";"256GB SSD";"Nvidia GeForce 930MX";"Linux";"1.64kg";58022.0
+"Dell";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i5 7440HQ 2.8GHz";"8GB";"256GB SSD";"Nvidia GeForce 930MX";"Windows 10";"1.64kg";62818.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Celeron Dual Core N3050 1.6GHz";"2GB";"500GB HDD";"Intel HD Graphics";"Windows 10";"2.20kg";20194.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Celeron Dual Core N3060 1.60GHz";"4GB";"500GB HDD";"Intel HD Graphics 400";"Windows 10";"1.8kg";16464.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Celeron Dual Core N3060 1.6GHz";"4GB";"500GB HDD";"Intel HD Graphics";"Linux";"2.2kg";14647.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i3 6006U 2.0GHz";"4GB";"128GB SSD";"AMD Radeon R7 M440";"Windows 10";"2.3kg";26587.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i3 6006U 2.0GHz";"4GB";"1TB HDD";"AMD Radeon R5 M420X";"Linux";"2.18kg";24280.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i3 6006U 2.0GHz";"4GB";"1TB HDD";"AMD Radeon R5 M420X";"Windows 10";"2.18kg";32714.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i3 6006U 2.0GHz";"4GB";"1TB HDD";"AMD Radeon R5 M430";"Linux";"2.25kg";24809.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i3 6006U 2.0GHz";"4GB";"1TB HDD";"Intel HD Graphics 520";"Linux";"2.18kg";23651.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i3 6006U 2.0GHz";"4GB";"1TB HDD";"Intel HD Graphics 520";"Linux";"2.25kg";19128.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i3 6006U 2.0GHz";"4GB";"1TB HDD";"Intel HD Graphics 520";"Windows 10";"2.18kg";29763.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i3 6006U 2GHz";"4GB";"1TB HDD";"AMD Radeon R5 M420";"Linux";"2.18kg";24776.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i3 6006U 2GHz";"4GB";"1TB HDD";"AMD Radeon R5 M420";"Windows 10";"2.18kg";32922.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i3 6006U 2GHz";"4GB";"1TB HDD";"AMD Radeon R5 M430";"Windows 10";"2.2kg";29074.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i3 6006U 2GHz";"4GB";"1TB HDD";"Intel HD Graphics 520";"Windows 10";"2.3kg";22306.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i3 6006U 2GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"Windows 10";"2.29kg";26108.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i3 6006U 2GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"2kg";35432.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i3 6100U 2.3GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"Windows 10";"2.06kg";25680.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i3 7100U 2.4GHz";"4GB";"128GB SSD";"Intel HD Graphics 620";"Windows 10";"2.18kg";29145.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i3 7100U 2.4GHz";"4GB";"1TB HDD";"Intel HD Graphics 620";"Windows 10";"2.18kg";31255.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i3 7100U 2.4GHz";"6GB";"1TB HDD";"Intel HD Graphics 620";"Windows 10";"2.3kg";24456.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i3 7100U 2.4GHz";"8GB";"1TB HDD";"Intel HD Graphics 620";"Windows 10";"2.3kg";24456.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i5 6200U 2.3GHz";"4GB";"500GB HDD";"AMD Radeon R5 M315";"Windows 7";"2.24kg";40981.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i5 6200U 2.3GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"Linux";"2.09kg";27900.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i5 6200U 2.3GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"Windows 10";"1.95kg";38890.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i5 6200U 2.3GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"Windows 7";"2.24kg";39268.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i5 7200U 2.5GHz";"12GB";"1TB HDD";"Intel HD Graphics 620";"Windows 10";"2.25kg";34579.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i5 7200U 2.5GHz";"4GB";"1TB HDD";"AMD Radeon R5 M420";"Windows 10";"2.18kg";36497.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i5 7200U 2.5GHz";"4GB";"1TB HDD";"Intel HD Graphics 520";"Linux";"2.18kg";27805.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i5 7200U 2.5GHz";"4GB";"1TB HDD";"Intel HD Graphics 620";"Windows 10";"2.18kg";37726.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i5 7200U 2.5GHz";"4GB";"500GB HDD";"AMD Radeon R5 M430";"Windows 10";"2.25kg";31915.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i5 7200U 2.5GHz";"4GB";"500GB HDD";"Intel HD Graphics 620";"Windows 10";"1.9kg";43956.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i5 7200U 2.5GHz";"8GB";"128GB SSD";"Intel HD Graphics 620";"Windows 10";"1.95kg";43157.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i5 7200U 2.5GHz";"8GB";"128GB SSD";"Intel HD Graphics 620";"Windows 10";"2.18kg";38042.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i5 7200U 2.5GHz";"8GB";"1TB HDD";"AMD Radeon R7 M445";"Linux";"2.32kg";31410.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i5 7200U 2.5GHz";"8GB";"1TB HDD";"AMD Radeon R7 M445";"Windows 10";"2.36kg";34046.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i5 7200U 2.5GHz";"8GB";"1TB HDD";"AMD Radeon R7 M445";"Windows 10";"2.5kg";41772.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i5 7200U 2.5GHz";"8GB";"1TB HDD";"Intel HD Graphics 620";"Windows 10";"2.14kg";28769.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i5 7300U 2.6GHz";"4GB";"500GB HDD";"Intel HD Graphics 620";"Linux";"1.93kg";46301.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i5 7300U 2.6GHz";"4GB";"500GB HDD";"Intel HD Graphics 620";"Windows 10";"1.93kg";51096.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i5 7300U 2.6GHz";"8GB";"500GB HDD";"Intel HD Graphics 620";"Windows 10";"1.9kg";53734.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i7 7500U 2.7GHz";"12GB";"1TB HDD";"Intel HD Graphics 620";"Windows 10";"2.3kg";37993.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i7 7500U 2.7GHz";"8GB";"1TB HDD";"AMD Radeon R5 M430";"Linux";"2.3kg";42944.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Core i7 7500U 2.7GHz";"8GB";"1TB HDD";"AMD Radeon R7 M445";"Windows 10";"2.36kg";39907.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Pentium Quad Core N3700 1.6GHz";"4GB";"500GB HDD";"Intel HD Graphics";"Linux";"2.2kg";20966.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Pentium Quad Core N3700 1.6GHz";"4GB";"500GB HDD";"Intel HD Graphics";"Windows 10";"2.2kg";23656.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Pentium Quad Core N3710 1.6GHz";"4GB";"500GB HDD";"Intel HD Graphics";"Linux";"2.2kg";17263.0
+"Dell";"Notebook";15.6;"1366x768";"Intel Pentium Quad Core N3710 1.6GHz";"4GB";"500GB HDD";"Intel HD Graphics";"Windows 10";"2.2kg";19661.0
+"Dell";"Notebook";15.6;"4K Ultra HD / Touchscreen 3840x2160";"Intel Core i5 7300HQ 2.5GHz";"8GB";"256GB SSD";"Nvidia GeForce GTX 1050";"Windows 10";"2.06kg";93187.0
+"Dell";"Notebook";15.6;"4K Ultra HD / Touchscreen 3840x2160";"Intel Core i7 7700HQ 2.8GHz";"16GB";"1TB SSD";"Nvidia GeForce GTX 1050";"Windows 10";"2.06kg";127819.0
+"Dell";"Notebook";15.6;"4K Ultra HD / Touchscreen 3840x2160";"Intel Core i7 7700HQ 2.8GHz";"16GB";"512GB SSD";"Nvidia GeForce GTX 1050";"Windows 10";"2.06kg";127713.0
+"Dell";"Notebook";15.6;"4K Ultra HD / Touchscreen 3840x2160";"Intel Core i7 7700HQ 2.8GHz";"32GB";"1TB SSD";"Nvidia GeForce GTX 1050";"Windows 10";"2.06kg";140606.0
+"Dell";"Notebook";15.6;"Full HD / Touchscreen 1920x1080";"Intel Core i7 7500U 2.7GHz";"16GB";"1TB HDD";"AMD Radeon R7 M445";"Windows 10";"2.3kg";45769.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i3 6006U 2.0GHz";"4GB";"1TB HDD";"AMD Radeon R5 M430";"Linux";"2.25kg";22804.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i3 6006U 2GHz";"4GB";"1TB HDD";"AMD Radeon R5 M430";"Windows 10";"2.2kg";23923.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i3 6006U 2GHz";"4GB";"256GB SSD";"AMD Radeon R5 M430";"Linux";"2.2kg";25841.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i3 6006U 2GHz";"4GB";"256GB SSD";"AMD Radeon R5 M430";"Windows 10";"2.2kg";26582.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i3 6006U 2GHz";"8GB";"256GB SSD";"AMD Radeon R5 M420X";"Windows 10";"2kg";39374.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 6300U 2.4GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 7";"2.09kg";56634.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 6300U 2.4GHz";"8GB";"500GB HDD";"Intel HD Graphics 520";"Windows 10";"2.09kg";55755.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"4GB";"128GB SSD +  1TB HDD";"Nvidia GeForce 940MX";"Windows 10";"2.18kg";48618.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"4GB";"1TB HDD";"Intel HD Graphics";"Windows 10";"2.25kg";29784.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"4GB";"1TB HDD";"Intel HD Graphics 620";"Windows 10";"2.18kg";35005.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"4GB";"256GB SSD";"AMD Radeon R5 M430";"Linux";"2.3kg";31910.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"4GB";"256GB SSD";"AMD Radeon R5 M430";"Windows 10";"2.3kg";34046.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"4GB";"500GB HDD";"AMD Radeon R5 M430";"Windows 10";"2.3kg";31169.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"128GB SSD";"Intel HD Graphics 620";"Windows 10";"1.9kg";50350.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"1TB HDD";"AMD Radeon R5 M430";"Windows 10";"2.24kg";30104.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"1TB HDD";"AMD Radeon R7 M445";"Windows 10";"2.36kg";34036.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"1TB HDD";"Intel HD Graphics 620";"Linux";"1.98kg";38682.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"1TB HDD";"Intel HD Graphics 620";"Windows 10";"2.18kg";44543.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"AMD Radeon R5 M420";"Windows 10";"2.18kg";42082.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"AMD Radeon R7 M445";"Windows 10";"2.36kg";47366.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.9kg";59514.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"2.18kg";39960.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"2.18kg";42358.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7300U 2.6GHz";"16GB";"512GB SSD";"Intel HD Graphics 620";"Windows 10";"1.93kg";76013.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7300U 2.6GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.9kg";62818.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7300U 2.6GHz";"8GB";"500GB HDD";"Intel HD Graphics 620";"Windows 10";"1.9kg";49817.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7440HQ 2.8GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.9kg";73367.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"4GB";"1TB HDD";"AMD Radeon 530";"Windows 10";"2.2kg";41346.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"4GB";"256GB SSD";"AMD Radeon 530";"Windows 10";"2.2kg";39907.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"128GB SSD +  1TB HDD";"AMD Radeon 530";"Windows 10";"2.33kg";44969.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"1TB HDD";"AMD Radeon 520";"Linux";"2.2kg";34473.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"256GB SSD";"AMD Radeon 520";"Linux";"2.2kg";36090.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"256GB SSD";"AMD Radeon 520";"Windows 10";"2.13kg";38788.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"256GB SSD";"AMD Radeon 530";"Windows 10";"2.2kg";42487.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"256GB SSD";"AMD Radeon 530";"Windows 10";"2.2kg";42624.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"256GB SSD";"Nvidia GeForce 940MX";"Windows 10";"2kg";60886.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"2TB HDD";"AMD Radeon 530";"Windows 10";"2.02kg";40440.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"16GB";"?";"AMD Radeon R7 M445";"Windows 10";"2.3kg";62939.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"16GB";"256GB SSD";"AMD Radeon R7 M445";"Linux";"2.36kg";47899.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"16GB";"2TB HDD";"AMD Radeon R7 M445";"Windows 10";"2.32kg";52747.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"4GB";"256GB SSD";"AMD Radeon R5 M420";"Windows 10";"2.18kg";39374.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce 940MX";"Windows 10";"2.0kg";64309.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"1TB HDD";"AMD Radeon R5 M430";"Linux";"2.2kg";31963.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"1TB HDD";"Nvidia GeForce GT 940MX";"Windows 10";"1.98kg";51203.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"AMD Radeon R5 M430";"Linux";"2.2kg";39908.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"AMD Radeon R5 M430";"Windows 10";"2.2kg";39694.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"AMD Radeon R7 M445";"Linux";"2.33kg";41499.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"AMD Radeon R7 M445";"Windows 10";"2.33kg";47899.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Nvidia GeForce 940MX";"Windows 10";"2.18kg";53808.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Nvidia GeForce GT 940MX";"Linux";"1.98kg";47687.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7600U 2.8GHz";"16GB";"256GB SSD";"Nvidia GeForce 930MX";"Windows 10";"1.93kg";81913.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7600U 2.8GHz";"8GB";"256GB SSD";"Nvidia GeForce 930MX";"Windows 10";"1.93kg";72941.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"512GB SSD";"Nvidia GeForce GTX 1050";"Windows 10";"2.06kg";101179.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"256GB SSD";"Nvidia GeForce GTX 1050";"Windows 10";"2kg";97450.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"16GB";"256GB SSD +  2TB HDD";"AMD Radeon 530";"Linux";"2.02kg";55891.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"16GB";"256GB SSD +  2TB HDD";"AMD Radeon 530";"Windows 10";"2.2kg";60473.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"16GB";"256GB SSD +  2TB HDD";"AMD Radeon 530";"Windows 10";"2.2kg";64962.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"128GB SSD +  1TB HDD";"AMD Radeon 530";"Windows 10";"2.36kg";52162.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"128GB SSD +  1TB HDD";"Intel UHD Graphics 620";"Windows 10";"2.02kg";45555.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"128GB SSD +  2TB HDD";"AMD Radeon 530";"Windows 10";"2.02kg";51730.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"128GB SSD +  2TB HDD";"AMD Radeon 530";"Windows 10";"2.2kg";52481.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"256GB SSD";"AMD Radeon 520";"Linux";"2.14kg";39165.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"256GB SSD";"AMD Radeon 520";"Windows 10";"2.13kg";40909.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"256GB SSD";"AMD Radeon 530";"Windows 10";"2.2kg";46354.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"256GB SSD";"AMD Radeon 530";"Windows 10";"6.2kg";48965.0
+"Dell";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"256GB SSD +  2TB HDD";"AMD Radeon 530";"Windows 10";"2.02kg";60868.0
+"Dell";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"256GB SSD +  1TB HDD";"Nvidia GeForce 940MX";"Windows 10";"2.16kg";60224.0
+"Dell";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"512GB SSD";"Nvidia GeForce 940MX";"Windows 10";"2.16kg";67240.0
+"Dell";"Notebook";15.6;"IPS Panel Touchscreen / 4K Ultra HD 3840x2160";"Intel Core i5 6300HQ 2.3GHz";"8GB";"256GB SSD";"Nvidia GeForce 960M";"Windows 10";"2.04kg";119917.0
+"Dell";"Notebook";15.6;"Touchscreen 1366x768";"Intel Core i3 7100U 2.4GHz";"6GB";"1TB HDD";"Intel HD Graphics 620";"Windows 10";"2.3kg";23390.0
+"Dell";"Notebook";15.6;"Touchscreen 1366x768";"Intel Core i3 7100U 2.4GHz";"8GB";"1TB HDD";"Intel HD Graphics 620";"Windows 10";"2.3kg";24989.0
+"Dell";"Notebook";15.6;"Touchscreen 1366x768";"Intel Core i5 7200U 2.5GHz";"8GB";"2TB HDD";"Intel HD Graphics 620";"Windows 10";"2.36kg";29697.0
+"Dell";"Notebook";17.3;"1600x900";"Intel Core i3 6006U 2.0GHz";"4GB";"1TB HDD";"AMD Radeon R7 M445";"Windows 10";"2.36kg";35112.0
+"Dell";"Notebook";17.3;"Full HD / Touchscreen 1920x1080";"Intel Core i7 8550U 1.8GHz";"16GB";"512GB SSD";"Nvidia GeForce 150MX";"Windows 10";"2.77kg";82531.0
+"Dell";"Notebook";17.3;"Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"128GB SSD +  1TB HDD";"AMD Radeon 530";"Windows 10";"2.8kg";57809.0
+"Dell";"Notebook";17.3;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"1TB HDD";"AMD Radeon R7 M445";"Linux";"2.83kg";46088.0
+"Dell";"Notebook";17.3;"Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"16GB";"256GB SSD +  2TB HDD";"AMD Radeon 530";"Windows 10";"2.8kg";69211.0
+"Dell";"Notebook";17.3;"Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"16GB";"256GB SSD +  2TB HDD";"AMD Radeon 530";"Windows 10";"2.8kg";74379.0
+"Dell";"Notebook";17.3;"Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"128GB SSD +  1TB HDD";"AMD Radeon 530";"Linux";"2.8kg";58555.0
+"Dell";"Notebook";17.3;"Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"128GB SSD +  1TB HDD";"AMD Radeon 530";"Windows 10";"2.8kg";57809.0
+"Dell";"Notebook";17.3;"Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"128GB SSD +  1TB HDD";"AMD Radeon 530";"Windows 10";"2.8kg";60846.0
+"Dell";"Notebook";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"128GB SSD +  1TB HDD";"AMD Radeon 530";"Linux";"2.8kg";47366.0
+"Dell";"Notebook";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"128GB SSD +  1TB HDD";"AMD Radeon 530";"Windows 10";"2.8kg";52162.0
+"Dell";"Notebook";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.7GHz";"8GB";"1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"4.42kg";109011.0
+"Dell";"Ultrabook";12.5;"1366x768";"Intel Core i3 6100U 2.3GHz";"4GB";"128GB SSD";"Intel HD Graphics 520";"Windows 7";"1.5kg";62177.0
+"Dell";"Ultrabook";12.5;"1366x768";"Intel Core i3 6100U 2.3GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"Windows 7";"1.5kg";60481.0
+"Dell";"Ultrabook";12.5;"1366x768";"Intel Core i5 6200U 2.3GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 7";"1.5kg";75290.0
+"Dell";"Ultrabook";12.5;"Full HD / Touchscreen 1920x1080";"Intel Core i5 6300U 2.4GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 7";"1.26kg";91289.0
+"Dell";"Ultrabook";12.5;"Full HD / Touchscreen 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics";"Windows 10";"1.36kg";78439.0
+"Dell";"Ultrabook";12.5;"Full HD 1920x1080";"Intel Core i7 7600U 2.8GHz";"16GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.18kg";99048.0
+"Dell";"Ultrabook";12.5;"Full HD 1920x1080";"Intel Core i7 7600U 2.8GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.6kg";90044.0
+"Dell";"Ultrabook";13.3;"Full HD / Touchscreen 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"256GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.42kg";98134.0
+"Dell";"Ultrabook";13.3;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.29kg";79867.0
+"Dell";"Ultrabook";13.3;"Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"256GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.23kg";74539.0
+"Dell";"Ultrabook";13.3;"Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"256GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.2kg";77251.0
+"Dell";"Ultrabook";13.3;"Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"256GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.41kg";50563.0
+"Dell";"Ultrabook";13.3;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.29kg";77683.0
+"Dell";"Ultrabook";13.3;"Full HD 1920x1080";"Intel Core i7 7560U 2.4GHz";"8GB";"256GB SSD";"Intel Iris Plus Graphics 640";"Windows 10";"1.23kg";73474.0
+"Dell";"Ultrabook";13.3;"Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"256GB SSD";"Intel UHD Graphics 620";"Windows 10";"?";77203.0
+"Dell";"Ultrabook";13.3;"Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"256GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.2kg";84130.0
+"Dell";"Ultrabook";13.3;"IPS Panel 4K Ultra HD / Touchscreen 3840x2160";"Intel Core i5 8250U 1.6GHz";"8GB";"128GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.21kg";85195.0
+"Dell";"Ultrabook";13.3;"IPS Panel 4K Ultra HD / Touchscreen 3840x2160";"Intel Core i7 8550U 1.8GHz";"16GB";"1TB SSD";"Intel UHD Graphics 620";"Windows 10";"1.21kg";133147.0
+"Dell";"Ultrabook";13.3;"IPS Panel 4K Ultra HD / Touchscreen 3840x2160";"Intel Core i7 8550U 1.8GHz";"8GB";"256GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.21kg";103843.0
+"Dell";"Ultrabook";13.3;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"128GB SSD";"Intel HD Graphics 620";"Windows 10";"1.29kg";47899.0
+"Dell";"Ultrabook";13.3;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"128GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.22kg";52162.0
+"Dell";"Ultrabook";13.3;"IPS Panel Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"4GB";"256GB SSD";"AMD Radeon 530";"Windows 10";"1.4kg";43602.0
+"Dell";"Ultrabook";13.3;"IPS Panel Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"256GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.21kg";86794.0
+"Dell";"Ultrabook";13.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"64GB";"256GB SSD";"AMD Radeon 530";"Windows 10";"1.4kg";50883.0
+"Dell";"Ultrabook";13.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"256GB SSD";"AMD Radeon 530";"Windows 10";"1.4kg";49651.0
+"Dell";"Ultrabook";13.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"256GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.21kg";87859.0
+"Dell";"Ultrabook";13.3;"Quad HD+ / Touchscreen 3200x1800";"Intel Core i5 6300U 2.4GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Linux";"1.23kg";58555.0
+"Dell";"Ultrabook";13.3;"Quad HD+ / Touchscreen 3200x1800";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.29kg";86527.0
+"Dell";"Ultrabook";13.3;"Quad HD+ / Touchscreen 3200x1800";"Intel Core i5 8250U 1.6GHz";"8GB";"256GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.23kg";99581.0
+"Dell";"Ultrabook";13.3;"Quad HD+ / Touchscreen 3200x1800";"Intel Core i7 7500U 2.7GHz";"16GB";"1TB SSD";"Intel HD Graphics 620";"Windows 10";"1.2kg";120094.0
+"Dell";"Ultrabook";13.3;"Quad HD+ / Touchscreen 3200x1800";"Intel Core i7 7500U 2.7GHz";"16GB";"512GB SSD";"Intel HD Graphics 620";"Windows 10";"1.2kg";142791.0
+"Dell";"Ultrabook";13.3;"Quad HD+ / Touchscreen 3200x1800";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.29kg";78695.0
+"Dell";"Ultrabook";13.3;"Quad HD+ / Touchscreen 3200x1800";"Intel Core i7 7560U 2.4GHz";"8GB";"256GB SSD";"Intel Iris Plus Graphics 640";"Windows 10";"1.23kg";73474.0
+"Dell";"Ultrabook";13.3;"Quad HD+ / Touchscreen 3200x1800";"Intel Core i7 7660U 2.5GHz";"16GB";"512GB SSD";"Intel Iris Plus Graphics 640";"Windows 10";"1.29kg";119348.0
+"Dell";"Ultrabook";13.3;"Quad HD+ / Touchscreen 3200x1800";"Intel Core i7 8550U 1.8GHz";"8GB";"256GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.2kg";74539.0
+"Dell";"Ultrabook";13.3;"Quad HD+ 3200x1800";"Intel Core i7 6500U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.3kg";67560.0
+"Dell";"Ultrabook";13.3;"Touchscreen / Quad HD+ 3200x1800";"Intel Core i7 8550U 1.8GHz";"16GB";"512GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.2kg";99581.0
+"Dell";"Ultrabook";14.0;"Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"256GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.6kg";61219.0
+"Dell";"Ultrabook";14.0;"Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"256GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.7kg";46834.0
+"Dell";"Ultrabook";14.0;"Full HD 1920x1080";"Intel Core i7 7600U 2.8GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Linux";"1.6kg";58555.0
+"Dell";"Ultrabook";14.0;"Full HD 1920x1080";"Intel Core i7 7600U 2.8GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.36kg";94572.0
+"Dell";"Ultrabook";14.0;"Full HD 1920x1080";"Intel Core i7 7600U 2.8GHz";"8GB";"512GB SSD";"Intel HD Graphics";"Windows 10";"1.36kg";89511.0
+"Dell";"Ultrabook";14.0;"Touchscreen 2560x1440";"Intel Core i7 6600U 2.6GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.5kg";104588.0
+"Dell";"Ultrabook";15.6;"Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"1TB HDD";"AMD Radeon 530";"Windows 10";"0.0002kg";35325.0
+"Dell";"Ultrabook";15.6;"Full HD 1920x1080";"Intel Core i7 8650U 1.9GHz";"16GB";"512GB SSD +  256GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.88kg";85673.0
+"Dell";"Ultrabook";15.6;"Full HD 1920x1080";"Intel Core i7 8650U 1.9GHz";"8GB";"256GB SSD +  256GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.88kg";69158.0
+"Dell";"Ultrabook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"256GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.88kg";58404.0
+"Dell";"Workstation";15.6;"4K Ultra HD / Touchscreen 3840x2160";"Intel Core i7 7700HQ 2.8GHz";"8GB";"256GB SSD";"Nvidia Quadro M1200";"Windows 10";"1.78kg";144496.0
+"Dell";"Workstation";15.6;"4K Ultra HD 3840x2160";"Intel Xeon E3-1505M V6 3GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia Quadro M1200";"Windows 10";"2.8kg";162771.0
+"Dell";"Workstation";15.6;"Full HD / Touchscreen 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"256GB SSD";"Nvidia Quadro M620";"Windows 10";"2.06kg";93933.0
+"Dell";"Workstation";15.6;"Full HD 1920x1080";"Intel Core i5 6440HQ 2.6GHz";"8GB";"500GB HDD";"AMD FirePro W5130M";"Windows 10";"2.23kg";72941.0
+"Dell";"Workstation";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"1TB HDD";"Nvidia Quadro M620";"Windows 10";"2.23kg";94732.0
+"Dell";"Workstation";15.6;"Full HD 1920x1080";"Intel Xeon E3-1505M V6 3GHz";"8GB";"64GB Flash Storage +  1TB HDD";"Nvidia Quadro M620";"Windows 10";"2.23kg";106188.0
+"Dell";"Workstation";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 6820HQ 2.7GHz";"16GB";"256GB SSD";"Nvidia Quadro M620";"Windows 10";"2.17kg";105228.0
+"Dell";"Workstation";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 6820HQ 2.7GHz";"16GB";"512GB SSD";"Nvidia Quadro M620";"Windows 10";"2.17kg";124569.0
+"Dell";"Workstation";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 6820HQ 2.7GHz";"8GB";"256GB SSD";"Nvidia Quadro M1200";"Windows 10";"2kg";113753.0
+"Dell";"Workstation";17.3;"Full HD 1920x1080";"Intel Core i7 7820HQ 2.9GHz";"16GB";"256GB SSD";"Nvidia Quadro M1200";"Windows 10";"3.42kg";153706.0
+"Fujitsu";"Notebook";15.6;"1366x768";"Intel Core i5 6200U 2.3GHz";"4GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"2.3kg";34579.0
+"Fujitsu";"Notebook";15.6;"1366x768";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"2.2kg";42571.0
+"Google";"Ultrabook";12.3;"Touchscreen 2400x1600";"Intel Core i5 7Y57 1.2GHz";"8GB";"128GB SSD";"Intel HD Graphics 615";"Chrome OS";"1.1kg";67932.0
+"Google";"Ultrabook";12.3;"Touchscreen 2400x1600";"Intel Core i5 7Y57 1.2GHz";"8GB";"256GB SSD";"Intel HD Graphics 615";"Chrome OS";"1.1kg";83064.0
+"Google";"Ultrabook";12.3;"Touchscreen 2400x1600";"Intel Core i7 7Y75 1.3GHz";"16GB";"512GB SSD";"Intel HD Graphics 615";"Chrome OS";"1.1kg";117163.0
+"HP";"2 in 1 Convertible";11.6;"Touchscreen 1366x768";"Intel Celeron Dual Core N3350 1.1GHz";"4GB";"32GB Flash Storage";"Intel HD Graphics 500";"Chrome OS";"1.4kg";32768.0
+"HP";"2 in 1 Convertible";11.6;"Touchscreen 1366x768";"Intel Celeron Dual Core N3350 1.1GHz";"8GB";"64GB Flash Storage";"Intel HD Graphics 500";"Chrome OS";"1.4kg";26374.0
+"HP";"2 in 1 Convertible";11.6;"Touchscreen 1366x768";"Intel Pentium Quad Core N4200 1.1GHz";"4GB";"256GB SSD";"Intel HD Graphics 505";"Windows 10";"1.45kg";41292.0
+"HP";"2 in 1 Convertible";13.3;"Full HD / Touchscreen 1920x1080";"Intel Core i5 6300U 2.4GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.48kg";86794.0
+"HP";"2 in 1 Convertible";13.3;"Full HD / Touchscreen 1920x1080";"Intel Core i5 7200U 2.5GHz";"4GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.28kg";90576.0
+"HP";"2 in 1 Convertible";13.3;"Full HD / Touchscreen 1920x1080";"Intel Core i5 7200U 2.5GHz";"4GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.28kg";95851.0
+"HP";"2 in 1 Convertible";13.3;"Full HD / Touchscreen 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.28kg";121319.0
+"HP";"2 in 1 Convertible";13.3;"Full HD / Touchscreen 1920x1080";"Intel Core i7 7600U 2.8GHz";"16GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.28kg";105228.0
+"HP";"2 in 1 Convertible";13.3;"Full HD / Touchscreen 1920x1080";"Intel Core i7 7600U 2.8GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.28kg";136344.0
+"HP";"2 in 1 Convertible";13.3;"IPS Panel 4K Ultra HD / Touchscreen 3840x2160";"Intel Core i5 8250U 1.6GHz";"8GB";"256GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.29kg";79867.0
+"HP";"2 in 1 Convertible";13.3;"IPS Panel 4K Ultra HD / Touchscreen 3840x2160";"Intel Core i7 8550U 1.8GHz";"16GB";"1TB SSD";"Intel UHD Graphics 620";"Windows 10";"1.29kg";130483.0
+"HP";"2 in 1 Convertible";13.3;"IPS Panel 4K Ultra HD / Touchscreen 3840x2160";"Intel Core i7 8550U 1.8GHz";"8GB";"512GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.29kg";106507.0
+"HP";"2 in 1 Convertible";13.3;"IPS Panel Touchscreen 1366x768";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.58kg";44575.0
+"HP";"2 in 1 Convertible";13.3;"Quad HD+ / Touchscreen 3200x1800";"Intel Core i7 7500U 2.7GHz";"16GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.42kg";74539.0
+"HP";"2 in 1 Convertible";13.3;"Touchscreen 2560x1440";"Intel Core i7 6600U 2.6GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.48kg";95851.0
+"HP";"2 in 1 Convertible";13.3;"Touchscreen 2560x1440";"Intel Core i7 6600U 2.6GHz";"8GB";"512GB SSD";"Intel HD Graphics 520";"Windows 10";"1.48kg";108745.0
+"HP";"2 in 1 Convertible";14.0;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i3 7100U 2.4GHz";"4GB";"128GB SSD";"Nvidia GeForce 940MX";"Windows 10";"1.63kg";37243.0
+"HP";"2 in 1 Convertible";15.6;"Touchscreen 1366x768";"Intel Core i5 7200U 2.5GHz";"4GB";"500GB HDD";"Intel HD Graphics 620";"Windows 10";"2.3kg";36487.0
+"HP";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"12GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050";"Windows 10";"2.62kg";66547.0
+"HP";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050";"Windows 10";"2.2kg";58555.0
+"HP";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"1TB HDD";"Nvidia GeForce GTX 1050";"Windows 10";"2.62kg";47899.0
+"HP";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"12GB";"1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"2.62kg";95851.0
+"HP";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"12GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1070";"Windows 10";"3.35kg";106507.0
+"HP";"Gaming";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i5 6300HQ 2.3GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"3.35kg";60154.0
+"HP";"Gaming";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i5 6300HQ 2.3GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 965M";"Windows 10";"2.75kg";74539.0
+"HP";"Gaming";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"12GB";"1TB HDD";"AMD Radeon RX 580";"Windows 10";"3.74kg";93187.0
+"HP";"Gaming";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"12GB";"1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"3.78kg";90523.0
+"HP";"Gaming";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050";"Windows 10";"3.35kg";73474.0
+"HP";"Gaming";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050";"Windows 10";"3.78kg";79814.0
+"HP";"Gaming";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050";"Windows 10";"3.35kg";63457.0
+"HP";"Netbook";11.6;"1366x768";"Intel Celeron Dual Core N3060 1.6GHz";"2GB";"32GB Flash Storage";"Intel HD Graphics 400";"Windows 10";"1.17kg";11136.0
+"HP";"Netbook";11.6;"1366x768";"Intel Celeron Dual Core N3060 1.6GHz";"4GB";"16GB Flash Storage";"Intel HD Graphics 400";"Chrome OS";"1.23kg";20513.0
+"HP";"Netbook";12.5;"1366x768";"Intel Core i5 6200U 2.3GHz";"4GB";"128GB SSD";"Intel HD Graphics 520";"Windows 7";"2.4kg";85195.0
+"HP";"Netbook";12.5;"1366x768";"Intel Core i5 7300U 2.6GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.26kg";74006.0
+"HP";"Netbook";12.5;"Full HD 1920x1080";"Intel Core i5 6200U 2.3GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.26kg";88925.0
+"HP";"Netbook";12.5;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"512GB SSD";"Intel HD Graphics 620";"Windows 10";"1.26kg";79015.0
+"HP";"Netbook";12.5;"Full HD 1920x1080";"Intel Core M 6Y75 1.2GHz";"8GB";"512GB SSD";"Intel HD Graphics 515";"Windows 10";"0.97kg";101659.0
+"HP";"Notebook";13.3;"1366x768";"Intel Core i3 7100U 2.4GHz";"4GB";"500GB HDD";"Intel HD Graphics 620";"Windows 10";"1.49kg";42624.0
+"HP";"Notebook";13.3;"Full HD 1920x1080";"Intel Core i3 7100U 2.4GHz";"4GB";"128GB SSD";"Intel HD Graphics 620";"Windows 10";"1.49kg";38309.0
+"HP";"Notebook";13.3;"Full HD 1920x1080";"Intel Core i5 6200U 2.3GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.16kg";90044.0
+"HP";"Notebook";13.3;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.49kg";51149.0
+"HP";"Notebook";13.3;"Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"512GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.49kg";51096.0
+"HP";"Notebook";13.3;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.49kg";58076.0
+"HP";"Notebook";13.3;"Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"16GB";"512GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.49kg";63777.0
+"HP";"Notebook";13.3;"Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"512GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.49kg";58768.0
+"HP";"Notebook";13.3;"IPS Panel Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"4GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.32kg";37243.0
+"HP";"Notebook";13.3;"IPS Panel Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.11kg";61219.0
+"HP";"Notebook";13.3;"IPS Panel Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.34kg";63350.0
+"HP";"Notebook";13.3;"IPS Panel Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"4GB";"128GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.49kg";38682.0
+"HP";"Notebook";13.3;"IPS Panel Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"4GB";"500GB HDD";"Intel UHD Graphics 620";"Windows 10";"1.49kg";35964.0
+"HP";"Notebook";13.3;"IPS Panel Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"4GB";"500GB HDD";"Intel UHD Graphics 620";"Windows 10";"1.49kg";40174.0
+"HP";"Notebook";13.3;"Quad HD+ / Touchscreen 3200x1800";"Intel Core M 6Y54 1.1GHz";"8GB";"256GB SSD";"Intel HD Graphics 515";"Windows 10";"1.16kg";90523.0
+"HP";"Notebook";13.3;"Quad HD+ 3200x1800";"Intel Pentium Dual Core 4405Y 1.5GHz";"4GB";"32GB Flash Storage";"Intel HD Graphics 515";"Chrome OS";"1.29kg";32768.0
+"HP";"Notebook";14.0;"1366x768";"Intel Celeron Dual Core N3060 1.6GHz";"2GB";"32GB Flash Storage";"Intel HD Graphics 400";"Windows 10";"1.44kg";13267.0
+"HP";"Notebook";14.0;"1366x768";"Intel Celeron Dual Core N3060 1.6GHz";"2GB";"32GB Flash Storage";"Intel HD Graphics 400";"Windows 10";"1.44kg";14866.0
+"HP";"Notebook";14.0;"1366x768";"Intel Celeron Dual Core N3060 1.6GHz";"4GB";"32GB SSD";"Intel HD Graphics 400";"Windows 10";"1.44kg";12202.0
+"HP";"Notebook";14.0;"1366x768";"Intel Core i3 7100U 2.4GHz";"4GB";"500GB HDD";"Intel HD Graphics 620";"Windows 10";"1.64kg";36444.0
+"HP";"Notebook";14.0;"1366x768";"Intel Core i5 6200U 2.3GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"Windows 10";"1.95kg";61219.0
+"HP";"Notebook";14.0;"1366x768";"Intel Core i5 6300U 2.4GHz";"4GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.48kg";58608.0
+"HP";"Notebook";14.0;"1366x768";"Intel Core i5 7200U 2.5GHz";"4GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.64kg";51842.0
+"HP";"Notebook";14.0;"1366x768";"Intel Core i5 7200U 2.5GHz";"4GB";"500GB HDD";"Intel HD Graphics 620";"Windows 10";"1.64kg";41506.0
+"HP";"Notebook";14.0;"1366x768";"Intel Core i5 7200U 2.5GHz";"4GB";"500GB HDD";"Intel HD Graphics 620";"Windows 10";"1.95kg";56477.0
+"HP";"Notebook";14.0;"1366x768";"Intel Core i5 7200U 2.5GHz";"4GB";"500GB HDD";"Intel HD Graphics 620";"Windows 10";"2.31kg";63350.0
+"HP";"Notebook";14.0;"1366x768";"Intel Core i5 7300U 2.6GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"2.31kg";59887.0
+"HP";"Notebook";14.0;"1366x768";"Intel Pentium Quad Core N3710 1.6GHz";"8GB";"2TB HDD";"Intel HD Graphics 405";"Windows 10";"1.94kg";20726.0
+"HP";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i5 6200U 2.3GHz";"4GB";"256GB SSD";"Intel HD Graphics 520";"Windows 7";"1.54kg";58608.0
+"HP";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i5 6200U 2.3GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"Windows 10";"1.54kg";53280.0
+"HP";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i5 6200U 2.3GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"Windows 7";"1.54kg";54932.0
+"HP";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i5 6200U 2.3GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 7";"1.43kg";78269.0
+"HP";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i5 6200U 2.3GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 7";"1.43kg";80613.0
+"HP";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i5 6200U 2.3GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 7";"1.95kg";63670.0
+"HP";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"4GB";"128GB SSD";"Intel HD Graphics 620";"Windows 10";"1.95kg";67400.0
+"HP";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"4GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.48kg";84716.0
+"HP";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"4GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.95kg";64203.0
+"HP";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.64kg";53840.0
+"HP";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.95kg";52215.0
+"HP";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Nvidia GeForce 930MX";"Windows 10";"1.64kg";55905.0
+"HP";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i5 7300U 2.6GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.48kg";67560.0
+"HP";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"1TB HDD";"Intel UHD Graphics 620";"Windows 10";"1.63kg";43264.0
+"HP";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.63kg";45821.0
+"HP";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i7 6500U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.43kg";118762.0
+"HP";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.48kg";68838.0
+"HP";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Nvidia GeForce 930MX";"Windows 10";"1.64kg";63160.0
+"HP";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i7 7600U 2.8GHz";"8GB";"1TB SSD";"Intel HD Graphics 620";"Windows 10";"1.48kg";93187.0
+"HP";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"256GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.63kg";52641.0
+"HP";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"256GB SSD";"Nvidia GeForce 930MX";"Windows 10";"1.63kg";54932.0
+"HP";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"512GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.63kg";57756.0
+"HP";"Notebook";14.0;"IPS Panel 1366x768";"Intel Core i5 8250U 1.6GHz";"4GB";"500GB HDD";"Intel UHD Graphics 620";"Windows 10";"1.63kg";38469.0
+"HP";"Notebook";14.0;"IPS Panel Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"6GB";"256GB SSD";"Nvidia GeForce 940MX";"Windows 10";"1.58kg";35112.0
+"HP";"Notebook";15.6;"1366x768";"AMD A12-Series 9700P 2.5GHz";"8GB";"2TB HDD";"AMD Radeon R7 Graphics";"Windows 10";"2.04kg";33514.0
+"HP";"Notebook";15.6;"1366x768";"AMD A6-Series 9220 2.5GHz";"4GB";"256GB SSD";"AMD Radeon R4 Graphics";"Windows 10";"1.86kg";19661.0
+"HP";"Notebook";15.6;"1366x768";"AMD A6-Series 9220 2.5GHz";"4GB";"500GB HDD";"AMD Radeon R4 Graphics";"Windows 10";"1.86kg";21259.0
+"HP";"Notebook";15.6;"1366x768";"AMD A6-Series A6-9220 2.5GHz";"8GB";"128GB SSD";"AMD Radeon R4 Graphics";"Windows 10";"1.91kg";23758.0
+"HP";"Notebook";15.6;"1366x768";"AMD E-Series 7110 1.8GHz";"4GB";"500GB HDD";"AMD Radeon R2 Graphics";"Windows 10";"1.86kg";15825.0
+"HP";"Notebook";15.6;"1366x768";"AMD E-Series 9000e 1.5GHz";"4GB";"500GB HDD";"AMD Radeon R2";"Windows 10";"2.1kg";17583.0
+"HP";"Notebook";15.6;"1366x768";"AMD E-Series E2-9000e 1.5GHz";"4GB";"500GB HDD";"AMD Radeon R2";"No OS";"1.86kg";13747.0
+"HP";"Notebook";15.6;"1366x768";"Intel Celeron Dual Core N3060 1.6GHz";"4GB";"128GB SSD";"Intel HD Graphics 400";"No OS";"1.86kg";15931.0
+"HP";"Notebook";15.6;"1366x768";"Intel Celeron Dual Core N3060 1.6GHz";"4GB";"1TB HDD";"Intel HD Graphics 400";"No OS";"1.86kg";15393.0
+"HP";"Notebook";15.6;"1366x768";"Intel Celeron Dual Core N3060 1.6GHz";"4GB";"500GB HDD";"Intel HD Graphics 400";"Windows 10";"2.1kg";18489.0
+"HP";"Notebook";15.6;"1366x768";"Intel Core i3 6006U 2GHz";"4GB";"128GB SSD";"Intel HD Graphics 520";"Windows 10";"1.63kg";36710.0
+"HP";"Notebook";15.6;"1366x768";"Intel Core i3 6006U 2GHz";"4GB";"1TB HDD";"Intel HD Graphics 520";"No OS";"1.86kg";18435.0
+"HP";"Notebook";15.6;"1366x768";"Intel Core i3 6006U 2GHz";"4GB";"500GB HDD";"AMD Radeon 520";"Windows 10";"1.86kg";23374.0
+"HP";"Notebook";15.6;"1366x768";"Intel Core i3 6006U 2GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"No OS";"1.86kg";19442.0
+"HP";"Notebook";15.6;"1366x768";"Intel Core i3 6006U 2GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"Windows 10";"1.86kg";23390.0
+"HP";"Notebook";15.6;"1366x768";"Intel Core i3 6100U 2.3GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"Windows 10";"2.07kg";34632.0
+"HP";"Notebook";15.6;"1366x768";"Intel Core i3 6100U 2.3GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"Windows 10";"2.31kg";37571.0
+"HP";"Notebook";15.6;"1366x768";"Intel Core i3 7100U 2.4GHz";"4GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"2.04kg";41026.0
+"HP";"Notebook";15.6;"1366x768";"Intel Core i3 7100U 2.4GHz";"4GB";"500GB HDD";"Intel HD Graphics 620";"Windows 10";"2.1kg";35617.0
+"HP";"Notebook";15.6;"1366x768";"Intel Core i5 6200U 2.3GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"No OS";"2.1kg";25415.0
+"HP";"Notebook";15.6;"1366x768";"Intel Core i5 6200U 2.3GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"Windows 10";"2.31kg";63883.0
+"HP";"Notebook";15.6;"1366x768";"Intel Core i5 6200U 2.3GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"Windows 7";"1.88kg";49657.0
+"HP";"Notebook";15.6;"1366x768";"Intel Core i5 7200U 2.50GHz";"8GB";"1TB HDD";"Nvidia GeForce 930MX";"Windows 10";"2.04kg";45102.0
+"HP";"Notebook";15.6;"1366x768";"Intel Core i5 7200U 2.5GHz";"4GB";"1TB HDD";"Intel HD Graphics 620";"Windows 10";"1.86kg";26038.0
+"HP";"Notebook";15.6;"1366x768";"Intel Core i5 7200U 2.5GHz";"4GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"2.04kg";52162.0
+"HP";"Notebook";15.6;"1366x768";"Intel Core i5 7200U 2.5GHz";"4GB";"500GB HDD";"AMD Radeon 520";"Windows 10";"1.86kg";32640.0
+"HP";"Notebook";15.6;"1366x768";"Intel Core i5 7200U 2.5GHz";"4GB";"500GB HDD";"Intel HD Graphics 620";"No OS";"1.86kg";20987.0
+"HP";"Notebook";15.6;"1366x768";"Intel Core i5 7200U 2.5GHz";"4GB";"500GB HDD";"Intel HD Graphics 620";"No OS";"1.96kg";26587.0
+"HP";"Notebook";15.6;"1366x768";"Intel Core i5 7200U 2.5GHz";"4GB";"500GB HDD";"Intel HD Graphics 620";"Windows 10";"1.86kg";25841.0
+"HP";"Notebook";15.6;"1366x768";"Intel Core i5 7200U 2.5GHz";"4GB";"500GB HDD";"Intel HD Graphics 620";"Windows 10";"2.04kg";39534.0
+"HP";"Notebook";15.6;"1366x768";"Intel Core i5 7200U 2.5GHz";"8GB";"128GB SSD";"Intel HD Graphics 620";"Windows 10";"1.91kg";31382.0
+"HP";"Notebook";15.6;"1366x768";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"AMD Radeon 520";"Windows 10";"1.91kg";32980.0
+"HP";"Notebook";15.6;"1366x768";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.91kg";30850.0
+"HP";"Notebook";15.6;"1366x768";"Intel Core i7 6500U 2.5GHz";"6GB";"1TB HDD";"AMD Radeon R5 M330";"Windows 10";"2.19kg";40706.0
+"HP";"Notebook";15.6;"1366x768";"Intel Core i7 7500U 2.7GHz";"8GB";"1TB HDD";"Intel HD Graphics 620";"Windows 10";"2.05kg";31862.0
+"HP";"Notebook";15.6;"1366x768";"Intel Core i7 7500U 2.7GHz";"8GB";"2TB HDD";"Intel HD Graphics 620";"Windows 10";"2.04kg";33514.0
+"HP";"Notebook";15.6;"1366x768";"Intel Pentium Quad Core N3710 1.6GHz";"4GB";"1TB HDD";"Intel HD Graphics 405";"Windows 10";"1.96kg";26640.0
+"HP";"Notebook";15.6;"1366x768";"Intel Pentium Quad Core N3710 1.6GHz";"8GB";"2TB HDD";"Intel HD Graphics 405";"Windows 10";"2.04kg";20726.0
+"HP";"Notebook";15.6;"1920x1080";"Intel Core i3 6006U 2GHz";"6GB";"1TB HDD";"AMD Radeon R5 M430";"Windows 10";"2.04kg";28718.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"AMD A12-Series 9720P 2.7GHz";"6GB";"1TB HDD";"AMD Radeon 530";"Windows 10";"2.1kg";28186.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"AMD A6-Series 9220 2.5GHz";"4GB";"1TB HDD";"AMD Radeon R4";"Windows 10";"2.1kg";21206.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"AMD A6-Series 9220 2.5GHz";"4GB";"256GB SSD";"AMD Radeon R4 Graphics";"Windows 10";"1.86kg";21232.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"AMD A6-Series A6-9220 2.5GHz";"4GB";"256GB SSD";"AMD Radeon 520";"Windows 10";"1.91kg";25516.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"AMD A9-Series 9410 2.9GHz";"6GB";"1.0TB Hybrid";"AMD Radeon R7 M440";"Windows 10";"2.04kg";29304.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"AMD A9-Series 9420 3GHz";"4GB";"1TB HDD";"AMD Radeon 520";"Windows 10";"2.1kg";26054.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"AMD A9-Series 9420 3GHz";"4GB";"256GB SSD";"AMD Radeon R5";"Windows 10";"1.91kg";26054.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"AMD A9-Series A9-9420 3GHz";"6GB";"128GB SSD +  1TB HDD";"AMD Radeon 520";"Windows 10";"2.1kg";34632.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"AMD E-Series E2-9000e 1.5GHz";"4GB";"500GB HDD";"AMD Radeon R2";"Windows 10";"2.1kg";18595.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i3 6006U 2GHz";"4GB";"128GB SSD";"Intel HD Graphics 520";"Windows 10";"1.91kg";23390.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i3 6006U 2GHz";"4GB";"128GB SSD +  1TB HDD";"AMD Radeon 520";"Windows 10";"2.1kg";26587.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i3 6006U 2GHz";"4GB";"1TB HDD";"AMD Radeon 520";"Windows 10";"2.1kg";24989.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i3 6006U 2GHz";"4GB";"1TB HDD";"Intel HD Graphics 520";"Windows 10";"1.86kg";24989.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i3 6006U 2GHz";"4GB";"1TB HDD";"Intel HD Graphics 520";"Windows 10";"2.1kg";25468.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i3 6006U 2GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"No OS";"1.86kg";18382.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i3 6006U 2GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"No OS";"2.1kg";18595.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i3 6006U 2GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"Windows 10";"1.86kg";21153.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i3 7100U 2.4GHz";"4GB";"128GB SSD";"Intel HD Graphics 620";"Windows 10";"2.1kg";37590.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i3 7100U 2.4GHz";"4GB";"500GB HDD";"Intel HD Graphics 620";"Windows 10";"2.04kg";36497.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 6200U 2.3GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"Windows 10";"2.07kg";48485.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 6200U 2.3GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"Windows 7";"2.31kg";50084.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 6200U 2.3GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"2.31kg";62072.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 6200U 2.3GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 7";"1.88kg";84130.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 6300U 2.4GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.84kg";101232.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 6300U 2.4GHz";"8GB";"256GB SSD +  500GB HDD";"Intel HD Graphics 520";"Windows 10";"1.84kg";112066.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"4GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"2.04kg";44702.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"1TB HDD";"Intel HD Graphics 620";"Windows 10";"1.86kg";34046.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"1TB HDD";"Intel HD Graphics 620";"Windows 10";"2.04kg";42944.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"No OS";"1.86kg";30636.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.84kg";60953.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.86kg";36764.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.96kg";31915.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Nvidia GeForce 930MX";"Windows 10";"2.04kg";47366.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"500GB HDD";"AMD FirePro W4190M ";"Windows 10";"1.9kg";61486.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7300U 2.6GHz";"8GB";"256GB SSD";"AMD Radeon R7 M465";"Windows 10";"1.84kg";71875.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"6GB";"256GB SSD";"AMD Radeon 520";"Windows 10";"1.91kg";32981.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"1TB HDD";"Intel UHD Graphics 620";"Windows 10";"2.1kg";42305.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"256GB SSD";"Nvidia GeForce 930MX ";"Windows 10";"2.1kg";46834.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 6500U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.84kg";65481.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 6500U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.96kg";36178.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"1TB HDD";"AMD FirePro W4190M ";"Windows 10";"1.9kg";67613.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"1TB HDD";"AMD Radeon 530";"Windows 10";"2.1kg";39694.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"1TB HDD";"Nvidia GeForce 930MX";"Windows 10";"2.04kg";47952.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"AMD Radeon 530";"Windows 10";"1.91kg";38309.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.84kg";64949.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.84kg";69478.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Nvidia GeForce 930MX";"Windows 10";"2.04kg";54292.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7820HQ 2.9GHz";"8GB";"256GB SSD";"Intel HD Graphics 630";"Windows 10";"2.31kg";76031.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"16GB";"512GB SSD";"Intel UHD Graphics 620";"Windows 10";"2.1kg";61752.0
+"HP";"Notebook";15.6;"Full HD 1920x1080";"Intel Pentium Quad Core N3710 1.6GHz";"4GB";"256GB SSD";"Intel HD Graphics 405";"Windows 10";"1.86kg";21259.0
+"HP";"Notebook";15.6;"IPS Panel Full HD 1366x768";"Intel Core i7 8550U 1.8GHz";"8GB";"1TB HDD";"Intel UHD Graphics 620";"Windows 10";"2.1kg";48059.0
+"HP";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"AMD A10-Series A10-9620P 2.5GHz";"6GB";"128GB SSD";"AMD Radeon 530";"Windows 10";"1.91kg";30311.0
+"HP";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"AMD A9-Series A9-9420 3GHz";"6GB";"256GB SSD";"AMD Radeon 530";"Windows 10";"1.95kg";34579.0
+"HP";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i3 7100U 2.4GHz";"8GB";"1TB HDD";"Nvidia GeForce 930MX ";"Windows 10";"2.1kg";38149.0
+"HP";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i5 7200U 2.70GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce 930MX";"Windows 10";"2.04kg";52162.0
+"HP";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i5 7300HQ 2.5GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050";"Windows 10";"2.2kg";58555.0
+"HP";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"4GB";"500GB HDD";"Intel HD Graphics 620";"Windows 10";"2.1kg";38469.0
+"HP";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 6700HQ 2.6GHz";"6GB";"1TB HDD";"Nvidia GeForce GTX 960M";"Windows 10";"2.18kg";42571.0
+"HP";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"1TB HDD";"Nvidia GeForce 940MX";"Windows 10";"1.91kg";52162.0
+"HP";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"12GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050";"Windows 10";"2.21kg";70703.0
+"HP";"Notebook";15.6;"Touchscreen 1366x768";"Intel Core i5 7200U 2.5GHz";"8GB";"1TB HDD";"Intel HD Graphics 620";"Windows 10";"2.04kg";29784.0
+"HP";"Notebook";15.6;"Touchscreen 1366x768";"Intel Core i5 8250U 1.6GHz";"4GB";"1TB HDD";"Intel UHD Graphics 620";"Windows 10";"2.04kg";27784.0
+"HP";"Notebook";17.0;"1600x900";"AMD A9-Series 9420 3GHz";"8GB";"1TB HDD";"AMD Radeon R5";"Windows 10";"2.6kg";27754.0
+"HP";"Notebook";17.3;"1600x900";"Intel Core i3 6006U 2GHz";"8GB";"1TB HDD";"Intel HD Graphics 520";"Windows 10";"2.54kg";26054.0
+"HP";"Notebook";17.3;"1600x900";"Intel Core i3 6006U 2GHz";"8GB";"1TB HDD";"Intel HD Graphics 520";"Windows 10";"2.65kg";28993.0
+"HP";"Notebook";17.3;"1600x900";"Intel Core i3 6006U 2GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"2.5kg";34094.0
+"HP";"Notebook";17.3;"1600x900";"Intel Core i5 7200U 2.5GHz";"8GB";"1TB HDD";"Nvidia GeForce 930MX";"Windows 10";"2.63kg";48485.0
+"HP";"Notebook";17.3;"Full HD 1920x1080";"AMD A6-Series 9220 2.5GHz";"4GB";"500GB HDD";"AMD Radeon 530";"Windows 10";"2.71kg";23390.0
+"HP";"Notebook";17.3;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Nvidia GeForce 930MX";"Windows 10";"2.63kg";57543.0
+"HP";"Notebook";17.3;"Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce 930MX";"Windows 10";"2.5kg";52055.0
+"HP";"Notebook";17.3;"Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"1TB HDD";"Nvidia GeForce 930MX";"Windows 10";"2.5kg";47739.0
+"HP";"Notebook";17.3;"Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"256GB SSD";"Intel UHD Graphics 620";"Windows 10";"2.5kg";49444.0
+"HP";"Notebook";17.3;"Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"256GB SSD";"Nvidia GeForce 930MX";"Windows 10";"2.5kg";49178.0
+"HP";"Notebook";17.3;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"1TB HDD";"Nvidia GeForce 930MX";"Windows 10";"2.63kg";68199.0
+"HP";"Notebook";17.3;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Nvidia GeForce 930MX";"Windows 10";"2.63kg";63936.0
+"HP";"Notebook";17.3;"Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"16GB";"512GB SSD";"Nvidia GeForce 930MX ";"Windows 10";"2.5kg";67719.0
+"HP";"Notebook";17.3;"Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"1TB HDD";"Nvidia GeForce 930MX ";"Windows 10";"2.5kg";54240.0
+"HP";"Notebook";17.3;"Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"256GB SSD";"Nvidia GeForce 930MX ";"Windows 10";"2.5kg";55678.0
+"HP";"Notebook";17.3;"IPS Panel Full HD 1920x1080";"AMD A10-Series 9600P 2.4GHz";"6GB";"2TB HDD";"AMD Radeon R7 M440";"Windows 10";"2.65kg";30317.0
+"HP";"Notebook";17.3;"IPS Panel Full HD 1920x1080";"AMD A10-Series 9620P 2.5GHz";"6GB";"2TB HDD";"AMD Radeon 530";"Windows 10";"2.71kg";34899.0
+"HP";"Notebook";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i3 6006U 2GHz";"4GB";"256GB SSD";"AMD Radeon R5 520";"Windows 10";"2.5kg";37243.0
+"HP";"Notebook";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"6GB";"2TB HDD";"AMD Radeon 520";"Windows 10";"2.71kg";37243.0
+"HP";"Notebook";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"1TB HDD";"Nvidia GeForce 930MX";"Windows 10";"2.5kg";48698.0
+"HP";"Notebook";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"16GB";"1TB HDD";"Nvidia GeForce MX150";"Windows 10";"2.9kg";56424.0
+"HP";"Ultrabook";12.5;"1366x768";"Intel Core i5 6300U 2.4GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 7";"1.26kg";100966.0
+"HP";"Ultrabook";12.5;"1366x768";"Intel Core i5 7200U 2.5GHz";"4GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.26kg";83064.0
+"HP";"Ultrabook";12.5;"4K Ultra HD / Touchscreen 3840x2160";"Intel Core M 6Y75 1.2GHz";"8GB";"240GB SSD";"Intel HD Graphics 515";"Windows 10";"1.09kg";165168.0
+"HP";"Ultrabook";12.5;"Full HD 1920x1080";"Intel Core i5 6200U 2.3GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"Windows 10";"1.26kg";84130.0
+"HP";"Ultrabook";12.5;"Full HD 1920x1080";"Intel Core i5 6200U 2.3GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 7";"1.26kg";63883.0
+"HP";"Ultrabook";12.5;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"4GB";"500GB HDD";"Intel HD Graphics 620";"Windows 10";"1.26kg";81998.0
+"HP";"Ultrabook";12.5;"Full HD 1920x1080";"Intel Core i7 6500U 2.50GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 7";"1.26kg";122382.0
+"HP";"Ultrabook";12.5;"Full HD 1920x1080";"Intel Core i7 6500U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.26kg";71875.0
+"HP";"Ultrabook";12.5;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.26kg";71129.0
+"HP";"Ultrabook";12.5;"IPS Panel 4K Ultra HD / Touchscreen 3840x2160";"Intel Core M 6Y75 1.2GHz";"8GB";"512GB SSD";"Intel HD Graphics 515";"Windows 10";"0.97kg";107306.0
+"HP";"Ultrabook";13.3;"Full HD 1920x1080";"Intel Core i7 6500U 2.5GHz";"8GB";"512GB SSD";"Intel HD Graphics 520";"Windows 10";"1.16kg";104909.0
+"HP";"Ultrabook";13.3;"IPS Panel 4K Ultra HD 3840x2160";"Intel Core i7 7500U 2.7GHz";"16GB";"512GB SSD";"Intel HD Graphics 620";"Windows 10";"1.3kg";109171.0
+"HP";"Ultrabook";13.3;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.11kg";71875.0
+"HP";"Ultrabook";13.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.32kg";74539.0
+"HP";"Ultrabook";13.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Nvidia GeForce MX150";"Windows 10";"1.38kg";59621.0
+"HP";"Ultrabook";13.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"512GB SSD";"Intel HD Graphics 620";"Windows 10";"1.34kg";70490.0
+"HP";"Ultrabook";13.3;"IPS Panel Quad HD+ / Touchscreen 3200x1800";"Intel Core M 6Y75 1.2GHz";"16GB";"512GB SSD";"Intel HD Graphics 515";"Windows 10";"1.16kg";104696.0
+"HP";"Ultrabook";13.3;"IPS Panel Quad HD+ 3200x1800";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.34kg";61006.0
+"HP";"Ultrabook";14.0;"2560x1440";"Intel Core i7 6500U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 7";"1.54kg";117120.0
+"HP";"Ultrabook";14.0;"Full HD 1920x1080";"Intel Core i5 7500U 2.7GHz";"4GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.48kg";57649.0
+"HP";"Ultrabook";14.0;"Full HD 1920x1080";"Intel Core i7 6500U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.43kg";79920.0
+"HP";"Ultrabook";14.0;"Full HD 1920x1080";"Intel Core i7 6500U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.54kg";100551.0
+"HP";"Ultrabook";14.0;"Full HD 1920x1080";"Intel Core i7 6500U 2.5GHz";"8GB";"512GB SSD";"Intel HD Graphics 520";"Windows 10";"1.54kg";78216.0
+"HP";"Ultrabook";14.0;"Full HD 1920x1080";"Intel Core i7 6500U 2.5GHz";"8GB";"512GB SSD";"Intel HD Graphics 520";"Windows 7";"1.54kg";99634.0
+"HP";"Ultrabook";14.0;"Full HD 1920x1080";"Intel Core i7 6600U 2.6GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 7";"1.43kg";77203.0
+"HP";"Ultrabook";14.0;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"512GB SSD";"Intel HD Graphics 620";"Windows 10";"1.48kg";111302.0
+"HP";"Ultrabook";14.0;"IPS Panel Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.36kg";93240.0
+"HP";"Ultrabook";15.6;"Full HD 1920x1080";"AMD A9-Series 9420 3GHz";"4GB";"256GB SSD";"AMD Radeon 520";"Windows 10";"1.91kg";26587.0
+"HP";"Ultrabook";15.6;"Full HD 1920x1080";"Intel Core i7 6500U 2.5GHz";"8GB";"256GB SSD";"AMD Radeon R7 M365X";"Windows 10";"1.84kg";69104.0
+"HP";"Ultrabook";15.6;"Full HD 1920x1080";"Intel Core i7 6500U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 7";"1.88kg";115710.0
+"HP";"Ultrabook";15.6;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.84kg";40067.0
+"HP";"Ultrabook";15.6;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"512GB SSD";"Intel HD Graphics 620";"Windows 10";"1.84kg";74006.0
+"HP";"Ultrabook";15.6;"Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.91kg";35112.0
+"HP";"Ultrabook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"256GB SSD";"Nvidia GeForce GTX 940MX";"Windows 10";"1.83kg";37243.0
+"HP";"Workstation";15.6;"Full HD 1920x1080";"Intel Core i7 6500U 2.5GHz";"8GB";"256GB SSD";"AMD FirePro W4190M";"Windows 7";"1.9kg";79654.0
+"HP";"Workstation";15.6;"Full HD 1920x1080";"Intel Core i7 6700HQ 2.6GHz";"8GB";"256GB SSD";"Nvidia Quadro M1000M";"Windows 7";"2.0kg";101179.0
+"HP";"Workstation";15.6;"Full HD 1920x1080";"Intel Core i7 6700HQ 2.6GHz";"8GB";"256GB SSD";"Nvidia Quadro M1000M";"Windows 7";"2.59kg";83171.0
+"HP";"Workstation";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD";"Nvidia Quadro M2200";"Windows 10";"2.6kg";128885.0
+"HP";"Workstation";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"256GB SSD";"Nvidia Quadro M1200";"Windows 10";"2.6kg";92616.0
+"HP";"Workstation";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"256GB SSD";"Nvidia Quadro M2200";"Windows 10";"3.14kg";110018.0
+"HP";"Workstation";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 6700HQ 2.6GHz";"8GB";"256GB SSD";"Nvidia Quadro M1000M";"Windows 7";"2.59kg";118762.0
+"HP";"Workstation";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 6820HQ 2.7GHz";"8GB";"8GB SSD";"Nvidia Quadro M1000M";"Windows 10";"2.0kg";119827.0
+"HP";"Workstation";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 7820HQ 2.9GHz";"8GB";"512GB SSD";"Intel HD Graphics 620";"Windows 10";"2.31kg";81732.0
+"HP";"Workstation";17.3;"1600x900";"Intel Core i5 7440HQ 2.8GHz";"8GB";"500GB HDD";"Nvidia Quadro M1200";"Windows 10";"3.14kg";99154.0
+"HP";"Workstation";17.3;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"500GB HDD";"Nvidia Quadro M1200";"Windows 10";"3.14kg";101658.0
+"HP";"Workstation";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 6700HQ 2.6GHz";"8GB";"1TB HDD";"AMD FirePro W6150M";"Windows 7";"3.0kg";154459.0
+"HP";"Workstation";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 6700HQ 2.6GHz";"8GB";"256GB SSD";"Nvidia Quadro M3000M";"Windows 7";"3kg";210425.0
+"HP";"Workstation";17.3;"IPS Panel Full HD 1920x1080";"Intel Xeon E3-1535M v5 2.9GHz";"16GB";"256GB SSD";"Nvidia Quadro M2000M";"Windows 7";"3kg";233846.0
+"Huawei";"Ultrabook";13.0;"IPS Panel Full HD 2160x1440";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.05kg";71875.0
+"Huawei";"Ultrabook";13.0;"IPS Panel Full HD 2160x1440";"Intel Core i7 7500U 2.7GHz";"8GB";"512GB SSD";"Intel HD Graphics 620";"Windows 10";"1.05kg";79867.0
+"Lenovo";"2 in 1 Convertible";10.1;"IPS Panel Touchscreen 1920x1200";"Intel Atom x5-Z8550 1.44GHz";"4GB";"64GB Flash Storage";"Intel HD Graphics 400";"Android";"0.69kg";29251.0
+"Lenovo";"2 in 1 Convertible";10.1;"IPS Panel Touchscreen 1920x1200";"Intel Atom x5-Z8550 1.44GHz";"4GB";"64GB Flash Storage";"Intel HD Graphics 400";"Windows 10";"0.69kg";25522.0
+"Lenovo";"2 in 1 Convertible";10.1;"IPS Panel Touchscreen 1920x1200";"Intel Atom x5-Z8550 1.44GHz";"4GB";"64GB Flash Storage";"Intel HD Graphics 400";"Windows 10";"0.69kg";34434.0
+"Lenovo";"2 in 1 Convertible";11.3;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core M m7-6Y75 1.2GHz";"8GB";"256GB SSD";"Intel HD Graphics 515";"Windows 10";"1.1kg";69211.0
+"Lenovo";"2 in 1 Convertible";13.3;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.37kg";74539.0
+"Lenovo";"2 in 1 Convertible";13.3;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.3kg";55092.0
+"Lenovo";"2 in 1 Convertible";13.3;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"512GB SSD";"Intel HD Graphics 620";"Windows 10";"1.37kg";97236.0
+"Lenovo";"2 in 1 Convertible";13.3;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.37kg";93636.0
+"Lenovo";"2 in 1 Convertible";13.3;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.37kg";103896.0
+"Lenovo";"2 in 1 Convertible";13.3;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"512GB SSD";"Intel HD Graphics 620";"Windows 10";"1.37kg";104962.0
+"Lenovo";"2 in 1 Convertible";13.3;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"512GB SSD";"Intel HD Graphics 620";"Windows 10";"1.37kg";107892.0
+"Lenovo";"2 in 1 Convertible";13.3;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"512GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.19kg";79867.0
+"Lenovo";"2 in 1 Convertible";13.3;"IPS Panel Quad HD+ / Touchscreen 3200x1800";"Intel Core i5 6260U 1.8GHz";"8GB";"256GB SSD";"Intel HD Graphics 540";"Windows 10";"1.3kg";63883.0
+"Lenovo";"2 in 1 Convertible";13.3;"IPS Panel Quad HD+ / Touchscreen 3200x1800";"Intel Core i7 6500U 2.5GHz";"16GB";"512GB SSD";"Intel HD Graphics 520";"Windows 10";"1.3kg";79867.0
+"Lenovo";"2 in 1 Convertible";13.3;"IPS Panel Quad HD+ / Touchscreen 3200x1800";"Intel Core i7 6560U 2.2GHz";"16GB";"1TB SSD";"Intel Iris Graphics 540";"Windows 10";"1.3kg";95851.0
+"Lenovo";"2 in 1 Convertible";13.9;"IPS Panel 4K Ultra HD / Touchscreen 3840x2160";"Intel Core i7 8550U 1.8GHz";"16GB";"512GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.4kg";98515.0
+"Lenovo";"2 in 1 Convertible";13.9;"IPS Panel 4K Ultra HD / Touchscreen 3840x2160";"Intel Core i7 8550U 1.8GHz";"16GB";"512GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.4kg";111835.0
+"Lenovo";"2 in 1 Convertible";13.9;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"256GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.4kg";85195.0
+"Lenovo";"2 in 1 Convertible";13.9;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.38kg";57490.0
+"Lenovo";"2 in 1 Convertible";13.9;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.38kg";71875.0
+"Lenovo";"2 in 1 Convertible";13.9;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"512GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.37kg";98515.0
+"Lenovo";"2 in 1 Convertible";14.0;"Full HD / Touchscreen 1920x1080";"Intel Core i5 6200U 2.3GHz";"4GB";"128GB SSD";"Intel HD Graphics 520";"Windows 10";"1.8kg";44383.0
+"Lenovo";"2 in 1 Convertible";14.0;"Full HD / Touchscreen 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.7kg";53227.0
+"Lenovo";"2 in 1 Convertible";14.0;"Full HD / Touchscreen 1920x1080";"Intel Core i7 7500U 2.7GHz";"16GB";"512GB SSD";"Intel HD Graphics 620";"Windows 10";"1.38kg";93187.0
+"Lenovo";"2 in 1 Convertible";14.0;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i3 7100U 2.4GHz";"4GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.74kg";33514.0
+"Lenovo";"2 in 1 Convertible";14.0;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i7 6500U 2.5GHz";"4GB";"128GB SSD";"Intel HD Graphics 520";"Windows 10";"1.8kg";33993.0
+"Lenovo";"2 in 1 Convertible";14.0;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i7 6500U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.8kg";88925.0
+"Lenovo";"2 in 1 Convertible";14.0;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i7 6600U 2.6GHz";"8GB";"512GB SSD";"Nvidia Quadro M500M";"Windows 7";"1.8kg";109245.0
+"Lenovo";"2 in 1 Convertible";14.0;"IPS Panel Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"256GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.74kg";47899.0
+"Lenovo";"2 in 1 Convertible";14.0;"IPS Panel Touchscreen 2560x1440";"Intel Core i5 6200U 2.3GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.36kg";87220.0
+"Lenovo";"2 in 1 Convertible";14.0;"IPS Panel Touchscreen 2560x1440";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.42kg";124143.0
+"Lenovo";"2 in 1 Convertible";14.0;"IPS Panel Touchscreen 2560x1440";"Intel Core i7 6500U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.27kg";124622.0
+"Lenovo";"2 in 1 Convertible";14.0;"IPS Panel Touchscreen 2560x1440";"Intel Core i7 6600U 2.6GHz";"16GB";"512GB SSD";"Intel HD Graphics 520";"Windows 10";"2.8kg";130004.0
+"Lenovo";"2 in 1 Convertible";14.0;"Touchscreen 2560x1440";"Intel Core i7 6600U 2.6GHz";"16GB";"512GB SSD";"Intel HD Graphics 520";"Windows 10";"1.36kg";133147.0
+"Lenovo";"2 in 1 Convertible";14.0;"Touchscreen 2560x1440";"Intel Core i7 7500U 2.7GHz";"16GB";"512GB SSD";"Intel HD Graphics 620";"Windows 10";"1.42kg";133680.0
+"Lenovo";"2 in 1 Convertible";14.0;"Touchscreen 2560x1440";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.42kg";137996.0
+"Lenovo";"2 in 1 Convertible";15.6;"Full HD / Touchscreen 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"AMD Radeon R7 M460";"Windows 10";"2.08kg";51096.0
+"Lenovo";"2 in 1 Convertible";15.6;"IPS Panel 4K Ultra HD / Touchscreen 3840x2160";"Intel Core i7 7700HQ 2.8GHz";"16GB";"512GB SSD";"Nvidia GeForce GTX 1050";"Windows 10";"2kg";101179.0
+"Lenovo";"2 in 1 Convertible";15.6;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i5 6200U 2.3GHz";"4GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"2.1kg";46194.0
+"Lenovo";"2 in 1 Convertible";15.6;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i7 6500U 2.5GHz";"4GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.8kg";45129.0
+"Lenovo";"2 in 1 Convertible";15.6;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"256GB SSD";"Intel HD Graphics 630";"Windows 10";"2kg";69211.0
+"Lenovo";"2 in 1 Convertible";15.6;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"512GB SSD";"Nvidia GeForce GTX 1050M";"Windows 10";"2kg";90523.0
+"Lenovo";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"512GB SSD";"Nvidia GeForce GTX 1050 Ti";"Windows 10";"2.4kg";63883.0
+"Lenovo";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"512GB SSD";"Nvidia GeForce GTX 1060";"No OS";"2.4kg";74486.0
+"Lenovo";"Gaming";15.6;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i7 6700HQ 2.6GHz";"16GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 960M";"Windows 10";"2.6kg";54826.0
+"Lenovo";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"AMD FX 8800P 2.1GHz";"16GB";"512GB SSD +  1TB HDD";"AMD Radeon R9 M385";"Windows 10";"2.5kg";53227.0
+"Lenovo";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i5 7300HQ 2.5GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050";"No OS";"2.4kg";43104.0
+"Lenovo";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i5 7300HQ 2.5GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050";"Windows 10";"2.5kg";53227.0
+"Lenovo";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i5 7300HQ 2.5GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1060";"No OS";"2.4kg";52694.0
+"Lenovo";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i5 7300HQ 2.5GHz";"8GB";"1TB HDD";"Nvidia GeForce GTX 1050";"No OS";"2.5kg";54186.0
+"Lenovo";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i5 7300HQ 2.5GHz";"8GB";"1TB HDD";"Nvidia GeForce GTX 1050";"Windows 10";"2.4kg";43637.0
+"Lenovo";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i5 7300HQ 2.5GHz";"8GB";"256GB SSD";"Nvidia GeForce GTX 1050";"No OS";"2.4kg";41506.0
+"Lenovo";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i5 7300HQ 2.5GHz";"8GB";"256GB SSD";"Nvidia GeForce GTX 1050";"Windows 10";"2.5kg";44170.0
+"Lenovo";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 6700HQ 2.6GHz";"16GB";"512GB SSD";"Nvidia GeForce GTX 960";"Windows 10";"3.31kg";69531.0
+"Lenovo";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 6700HQ 2.6GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 960";"Windows 10";"3.31kg";63723.0
+"Lenovo";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 6700HQ 2.6GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 960<U+039C>";"Windows 10";"2.6kg";67773.0
+"Lenovo";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD";"Nvidia GeForce GTX 1050 Ti";"Windows 10";"2.5kg";57490.0
+"Lenovo";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050 Ti";"Windows 10";"2.5kg";62818.0
+"Lenovo";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"3.2kg";79867.0
+"Lenovo";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  2TB HDD";"Nvidia GeForce GTX 1050 Ti";"Windows 10";"2.4kg";60154.0
+"Lenovo";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"512GB SSD +  1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"3.2kg";93187.0
+"Lenovo";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"4GB";"1TB HDD";"Nvidia GeForce GTX 1050";"Windows 10";"2.4kg";53227.0
+"Lenovo";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050";"Windows 10";"2.5kg";55838.0
+"Lenovo";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050 Ti";"Windows 10";"2.5kg";66547.0
+"Lenovo";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050M";"Windows 10";"2.5kg";59088.0
+"Lenovo";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"2.5kg";63350.0
+"Lenovo";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"3.2kg";69211.0
+"Lenovo";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"256GB SSD";"Nvidia GeForce GTX 1050M";"No OS";"2.4kg";46301.0
+"Lenovo";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1060";"No OS";"2.4kg";61219.0
+"Lenovo";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"3.2kg";74539.0
+"Lenovo";"Gaming";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 6700HQ 2.6GHz";"16GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 980M";"Windows 10";"4.6kg";122011.0
+"Lenovo";"Gaming";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 6820HK 2.7GHz";"16GB";"256GB SSD +  1.0TB Hybrid";"Nvidia GeForce GTX 980M";"Windows 10";"4.6kg";146520.0
+"Lenovo";"Gaming";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 6820HK 2.7GHz";"32GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1070";"Windows 10";"4.6kg";141885.0
+"Lenovo";"Gaming";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 6820HK 2.7GHz";"32GB";"512GB SSD +  1.0TB Hybrid";"Nvidia GeForce GTX 980M";"Windows 10";"4.6kg";172628.0
+"Lenovo";"Netbook";11.6;"1366x768";"Intel Celeron Dual Core N3060 1.6GHz";"4GB";"16GB SSD";"Intel HD Graphics 400";"Chrome OS";"1.25kg";14120.0
+"Lenovo";"Netbook";11.6;"IPS Panel 1366x768";"Intel Celeron Quad Core N3450 1.1GHz";"4GB";"128GB SSD";"Intel HD Graphics 500";"Windows 10";"1.59kg";29464.0
+"Lenovo";"Netbook";11.6;"Touchscreen 1366x768";"Intel Celeron Dual Core N3060 1.6GHz";"4GB";"128GB SSD";"Intel HD Graphics 400";"Windows 10";"1.4kg";25308.0
+"Lenovo";"Netbook";12.5;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i7 6500U 2.50GHz";"16GB";"512GB SSD";"Intel HD Graphics 520";"Windows 10";"1.3kg";87912.0
+"Lenovo";"Notebook";11.6;"1366x768";"Intel Celeron Dual Core N3350 1.1GHz";"2GB";"32GB Flash Storage";"Intel HD Graphics 500";"Windows 10";"1.15kg";16222.0
+"Lenovo";"Notebook";13.3;"1366x768";"Intel Celeron Dual Core 3855U 1.6GHz";"4GB";"16GB Flash Storage";"Intel HD Graphics 510";"Chrome OS";"1.45kg";24504.0
+"Lenovo";"Notebook";13.3;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"4GB";"128GB SSD";"Intel HD Graphics 620";"Windows 10";"1.44kg";46940.0
+"Lenovo";"Notebook";13.3;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.44kg";50563.0
+"Lenovo";"Notebook";13.3;"IPS Panel Full HD 1920x1080";"Intel Core i3 7100U 2.4GHz";"4GB";"128GB SSD";"Intel HD Graphics 620";"Windows 10";"1.5kg";29251.0
+"Lenovo";"Notebook";13.3;"IPS Panel Full HD 1920x1080";"Intel Core i3 7100U 2.4GHz";"4GB";"180GB SSD";"Intel HD Graphics 620";"Windows 10";"1.44kg";39161.0
+"Lenovo";"Notebook";13.3;"IPS Panel Full HD 1920x1080";"Intel Core i3 7100U 2.4GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.4kg";50563.0
+"Lenovo";"Notebook";13.3;"IPS Panel Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.1kg";53227.0
+"Lenovo";"Notebook";13.3;"IPS Panel Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.44kg";51149.0
+"Lenovo";"Notebook";13.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"16GB";"512GB SSD";"Intel HD Graphics 620";"Windows 10";"1.4kg";79867.0
+"Lenovo";"Notebook";13.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.4kg";53813.0
+"Lenovo";"Notebook";14.0;"1366x768";"Intel Celeron Dual Core N3050 1.6GHz";"2GB";"64GB Flash Storage";"Intel HD Graphics";"Windows 10";"1.5kg";12202.0
+"Lenovo";"Notebook";14.0;"1366x768";"Intel Celeron Dual Core N3060 1.6GHz";"2GB";"32GB Flash Storage";"Intel HD Graphics 400";"Windows 10";"1.42kg";13267.0
+"Lenovo";"Notebook";14.0;"1366x768";"Intel Celeron Dual Core N3060 1.6GHz";"4GB";"32GB Flash Storage";"Intel HD Graphics";"Windows 10";"1.43kg";14599.0
+"Lenovo";"Notebook";14.0;"1366x768";"Intel Celeron Dual Core N3350 1.1GHz";"4GB";"32GB Flash Storage";"Intel HD Graphics 500";"Windows 10";"1.44kg";15558.0
+"Lenovo";"Notebook";14.0;"1366x768";"Intel Celeron Dual Core N3350 1.1GHz";"4GB";"500GB HDD";"Intel HD Graphics 500";"Windows 10";"2.1kg";15931.0
+"Lenovo";"Notebook";14.0;"1366x768";"Intel Celeron Dual Core N3350 1.1GHz";"4GB";"64GB Flash Storage";"Intel HD Graphics 500";"Windows 10";"1.44kg";13267.0
+"Lenovo";"Notebook";14.0;"1366x768";"Intel Celeron Quad Core N3160 1.6GHz";"4GB";"16GB Flash Storage";"Intel HD Graphics 400";"Chrome OS";"1.5kg";17316.0
+"Lenovo";"Notebook";14.0;"1366x768";"Intel Core i5 6200U 2.3GHz";"4GB";"508GB Hybrid";"Intel HD Graphics 520";"Windows 7";"1.70kg";53387.0
+"Lenovo";"Notebook";14.0;"1366x768";"Intel Core i5 7200U 2.5GHz";"4GB";"500GB HDD";"Intel HD Graphics 620";"Windows 10";"2.02kg";52748.0
+"Lenovo";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i5 6200U 2.3GHz";"8GB";"180GB SSD";"Intel HD Graphics 520";"Windows 7";"1.7kg";63883.0
+"Lenovo";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i5 6200U 2.3GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.7kg";63191.0
+"Lenovo";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i5 6200U 2.3GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 7";"1.65kg";78056.0
+"Lenovo";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i5 6300HQ 2.3GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.8kg";63457.0
+"Lenovo";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"4GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.7kg";37243.0
+"Lenovo";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"4GB";"500GB HDD";"Intel HD Graphics 620";"Windows 10";"1.87kg";41825.0
+"Lenovo";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"180GB SSD";"Intel HD Graphics 620";"Windows 10";"1.7kg";72674.0
+"Lenovo";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.65kg";71662.0
+"Lenovo";"Notebook";14.0;"IPS Panel 2560x1440";"Intel Core i7 6600U 2.6GHz";"16GB";"256GB SSD";"Intel HD Graphics 520";"Windows 7";"1.1kg";139594.0
+"Lenovo";"Notebook";14.0;"IPS Panel Full HD 1920x1080";"Intel Core i3 7130U 2.7GHz";"4GB";"128GB SSD";"Intel HD Graphics 620";"Windows 10";"1.7kg";31915.0
+"Lenovo";"Notebook";14.0;"IPS Panel Full HD 1920x1080";"Intel Core i3 7130U 2.7GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"No OS";"1.7kg";31915.0
+"Lenovo";"Notebook";14.0;"IPS Panel Full HD 1920x1080";"Intel Core i5 6200U 2.3GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.9kg";57117.0
+"Lenovo";"Notebook";14.0;"IPS Panel Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.9kg";49977.0
+"Lenovo";"Notebook";14.0;"IPS Panel Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Nvidia GeForce 920MX";"Windows 10";"1.87kg";45665.0
+"Lenovo";"Notebook";14.0;"IPS Panel Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Nvidia GeForce 940MX";"Windows 10";"1.5kg";58555.0
+"Lenovo";"Notebook";14.0;"IPS Panel Full HD 1920x1080";"Intel Core i5 7300HQ 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 630";"Windows 10";"1.7kg";78535.0
+"Lenovo";"Notebook";14.0;"IPS Panel Full HD 1920x1080";"Intel Core i5 7300U 2.6GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.32kg";87912.0
+"Lenovo";"Notebook";14.0;"IPS Panel Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"256GB SSD";"AMD Radeon RX 550";"Windows 10";"1.75kg";59462.0
+"Lenovo";"Notebook";14.0;"IPS Panel Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"256GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.75kg";55891.0
+"Lenovo";"Notebook";14.0;"IPS Panel Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.58kg";78855.0
+"Lenovo";"Notebook";14.0;"IPS Panel Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Nvidia GeForce 940MX";"Windows 10";"1.87kg";45768.0
+"Lenovo";"Notebook";14.0;"IPS Panel Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"512GB SSD";"AMD Radeon R7 M460";"No OS";"1.5kg";42571.0
+"Lenovo";"Notebook";15.6;"1366x768";"AMD A12-Series 9720P 3.6GHz";"8GB";"1TB HDD";"AMD Radeon R7";"Windows 10";"2.2kg";22858.0
+"Lenovo";"Notebook";15.6;"1366x768";"AMD A6-Series 7310 2GHz";"4GB";"500GB HDD";"AMD Radeon R4";"Windows 10";"2.19kg";15878.0
+"Lenovo";"Notebook";15.6;"1366x768";"AMD A6-Series 9220 2.9GHz";"4GB";"500GB HDD";"AMD Radeon R4 Graphics";"No OS";"2.2kg";16464.0
+"Lenovo";"Notebook";15.6;"1366x768";"AMD E-Series 9000 2.2GHz";"4GB";"500GB HDD";"AMD Radeon R2 Graphics";"Windows 10";"2.2kg";15931.0
+"Lenovo";"Notebook";15.6;"1366x768";"Intel Celeron Dual Core 3855U 1.6GHz";"4GB";"500GB HDD";"Intel HD Graphics 510";"Windows 10";"2.1kg";16944.0
+"Lenovo";"Notebook";15.6;"1366x768";"Intel Celeron Dual Core N3350 1.1GHz";"4GB";"128GB SSD";"Intel HD Graphics 500";"No OS";"1.9kg";14419.0
+"Lenovo";"Notebook";15.6;"1366x768";"Intel Celeron Dual Core N3350 1.1GHz";"4GB";"1TB HDD";"Intel HD Graphics 500";"No OS";"1.9kg";13446.0
+"Lenovo";"Notebook";15.6;"1366x768";"Intel Celeron Dual Core N3350 1.1GHz";"4GB";"1TB HDD";"Intel HD Graphics 500";"No OS";"2.2kg";17156.0
+"Lenovo";"Notebook";15.6;"1366x768";"Intel Celeron Dual Core N3350 1.1GHz";"4GB";"1TB HDD";"Intel HD Graphics 500";"Windows 10";"2.2kg";16304.0
+"Lenovo";"Notebook";15.6;"1366x768";"Intel Celeron Dual Core N3350 1.1GHz";"4GB";"500GB HDD";"Intel HD Graphics 500";"Windows 10";"2.2kg";22325.0
+"Lenovo";"Notebook";15.6;"1366x768";"Intel Celeron Quad Core N3710 1.6GHz";"8GB";"1TB HDD";"Intel HD Graphics 405";"No OS";"2.2kg";17530.0
+"Lenovo";"Notebook";15.6;"1366x768";"Intel Core i3 6006U 2.0GHz";"4GB";"128GB SSD";"Intel HD Graphics 520";"Windows 10";"2.1kg";22858.0
+"Lenovo";"Notebook";15.6;"1366x768";"Intel Core i3 6006U 2.0GHz";"4GB";"128GB SSD";"Intel HD Graphics 520";"Windows 10";"2.3kg";30104.0
+"Lenovo";"Notebook";15.6;"1366x768";"Intel Core i3 6006U 2.0GHz";"4GB";"1TB HDD";"Intel HD Graphics 520";"No OS";"1.9kg";18062.0
+"Lenovo";"Notebook";15.6;"1366x768";"Intel Core i3 6006U 2.0GHz";"8GB";"1TB HDD";"Intel HD Graphics 520";"Windows 10";"2.2kg";24456.0
+"Lenovo";"Notebook";15.6;"1366x768";"Intel Core i3 6006U 2GHz";"4GB";"1TB HDD";"AMD Radeon R5 M430";"No OS";"1.9kg";19608.0
+"Lenovo";"Notebook";15.6;"1366x768";"Intel Core i3 6006U 2GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"No OS";"1.90kg";23976.0
+"Lenovo";"Notebook";15.6;"1366x768";"Intel Core i3 6006U 2GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"Windows 10";"2.1kg";26102.0
+"Lenovo";"Notebook";15.6;"1366x768";"Intel Core i3 6006U 2GHz";"8GB";"128GB SSD";"Intel HD Graphics 520";"Windows 10";"7.2kg";31382.0
+"Lenovo";"Notebook";15.6;"1366x768";"Intel Core i3 6006U 2GHz";"8GB";"256GB SSD";"Nvidia GeForce 920MX ";"No OS";"2.2kg";26587.0
+"Lenovo";"Notebook";15.6;"1366x768";"Intel Core i3 6006U 2GHz";"8GB";"2TB HDD";"Nvidia GeForce 920MX ";"No OS";"2.2kg";24456.0
+"Lenovo";"Notebook";15.6;"1366x768";"Intel Core i3 6100U 2.3GHz";"8GB";"1TB HDD";"Intel HD Graphics 520";"Windows 10";"2.29kg";24456.0
+"Lenovo";"Notebook";15.6;"1366x768";"Intel Core i5 6200U 2.3GHz";"4GB";"128GB SSD";"Intel HD Graphics 520";"Windows 10";"2.1kg";26268.0
+"Lenovo";"Notebook";15.6;"1366x768";"Intel Core i5 6200U 2.3GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"No OS";"2.1kg";21206.0
+"Lenovo";"Notebook";15.6;"1366x768";"Intel Core i5 6200U 2.3GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"Windows 10";"2.1kg";28772.0
+"Lenovo";"Notebook";15.6;"1366x768";"Intel Core i5 7200U 2.5GHz";"4GB";"128GB SSD";"Intel HD Graphics 620";"Windows 10";"1.9kg";26534.0
+"Lenovo";"Notebook";15.6;"1366x768";"Intel Core i5 7200U 2.5GHz";"4GB";"1TB HDD";"Intel HD Graphics 620";"No OS";"1.9kg";26102.0
+"Lenovo";"Notebook";15.6;"1366x768";"Intel Core i5 7200U 2.5GHz";"4GB";"500GB HDD";"Intel HD Graphics 620";"Windows 10";"2.38kg";56211.0
+"Lenovo";"Notebook";15.6;"1366x768";"Intel Core i5 7200U 2.5GHz";"8GB";"2TB HDD";"Nvidia GeForce 940MX";"No OS";"2.2kg";29251.0
+"Lenovo";"Notebook";15.6;"1366x768";"Intel Core i7 6500U 2.5GHz";"8GB";"500GB HDD";"Nvidia GeForce 920MX";"No OS";"2.2kg";33514.0
+"Lenovo";"Notebook";15.6;"1366x768";"Intel Pentium Quad Core N4200 1.1GHz";"4GB";"1TB HDD";"Intel HD Graphics 505";"No OS";"2.2kg";19181.0
+"Lenovo";"Notebook";15.6;"1366x768";"Intel Pentium Quad Core N4200 1.1GHz";"4GB";"1TB HDD";"Intel HD Graphics 505";"Windows 10";"2.2kg";16464.0
+"Lenovo";"Notebook";15.6;"4K Ultra HD 3840x2160";"Intel Core i7 6820HQ 2.7GHz";"16GB";"512GB SSD";"Nvidia Quadro M2000M";"Windows 7";"2.5kg";126274.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"AMD A10-Series 9600P 2.4GHz";"6GB";"1TB HDD";"AMD Radeon R5 430";"Windows 10";"2.4kg";26587.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"AMD A12-Series 9720P 3.6GHz";"12GB";"2TB HDD";"AMD Radeon 530";"Windows 10";"2.2kg";47899.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"AMD A12-Series 9720P 3.6GHz";"12GB";"512GB SSD";"AMD Radeon 530";"Windows 10";"2.2kg";50563.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"AMD A12-Series 9720P 3.6GHz";"6GB";"256GB SSD";"AMD Radeon 530";"Windows 10";"2.2kg";29251.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"AMD A12-Series 9720P 3.6GHz";"6GB";"256GB SSD";"AMD Radeon 530";"Windows 10";"2.2kg";31839.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"AMD A6-Series 9220 2.5GHz";"4GB";"128GB SSD";"AMD R4 Graphics";"Windows 10";"2.2kg";21259.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"AMD A9-Series 9420 2.9GHz";"4GB";"256GB SSD";"AMD Radeon 530";"Windows 10";"2.2kg";21259.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i3 6006U 2.0GHz";"4GB";"1TB HDD";"Intel HD Graphics 520";"No OS";"2.2kg";24989.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i3 6006U 2GHz";"4GB";"128GB SSD";"Intel HD Graphics 520";"No OS";"1.85kg";21499.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i3 6006U 2GHz";"4GB";"128GB SSD";"Intel HD Graphics 520";"Windows 10";"2.2kg";26587.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i3 6006U 2GHz";"4GB";"1TB HDD";"AMD Radeon R5 M430";"No OS";"2.2kg";25522.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i3 6006U 2GHz";"4GB";"1TB HDD";"Intel HD Graphics 520";"Windows 10";"1.85kg";22106.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i3 6006U 2GHz";"4GB";"1TB HDD";"Intel HD Graphics 520";"Windows 10";"1.85kg";23923.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i3 6006U 2GHz";"4GB";"1TB HDD";"Nvidia GeForce 920MX ";"Windows 10";"2.2kg";24936.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i3 6006U 2GHz";"4GB";"1TB HDD";"Nvidia GeForce 920MX ";"Windows 10";"2.2kg";30850.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i3 6006U 2GHz";"4GB";"256GB SSD";"Intel HD Graphics 520";"No OS";"2.2kg";23657.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i3 6100U 2.3GHz";"6GB";"128GB SSD";"Nvidia GeForce 920MX";"Windows 10";"2.4kg";30317.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i3 7100U 2.4GHz";"8GB";"1TB HDD";"Nvidia GeForce 940MX";"No OS";"2.2kg";26587.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i3 7130U 2.7GHz";"4GB";"128GB SSD";"Intel HD Graphics 620";"Windows 10";"2.05kg";33567.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 6200U 2.3GHz";"4GB";"1TB HDD";"Intel HD Graphics 520";"No OS";"2.15kg";24635.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 6200U 2.3GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"Windows 10";"2.2kg";28505.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 6200U 2.3GHz";"8GB";"1.0TB Hybrid";"AMD Radeon R5 M330";"Windows 10";"2.5kg";42011.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 6200U 2.3GHz";"8GB";"1TB HDD";"AMD Radeon R5 M330";"No OS";"2.32kg";31915.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 6200U 2.3GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"2.3kg";55923.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 6200U 2.3GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"2.3kg";71875.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"4GB";"128GB SSD";"Intel HD Graphics 620";"No OS";"2.2kg";24936.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"4GB";"1TB HDD";"Intel HD Graphics 620";"Windows 10";"1.9kg";29251.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"4GB";"1TB HDD";"Nvidia GeForce 920M";"Windows 10";"2.4kg";32448.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"4GB";"1TB HDD";"Nvidia GeForce 920MX";"No OS";"2.2kg";26587.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"4GB";"1TB HDD +  1TB HDD";"Intel HD Graphics 620";"Windows 10";"2.1kg";33111.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"6GB";"1TB HDD";"Intel HD Graphics 620";"Windows 10";"2.4kg";30050.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"6GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"2.2kg";30850.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"6GB";"256GB SSD";"Nvidia GeForce 920MX";"Windows 10";"2.4kg";37030.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"128GB SSD +  1TB HDD";"AMD R17M-M1-70";"Windows 10";"1.90kg";43317.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"128GB SSD +  1TB HDD";"AMD Radeon R5 M430";"Windows 10";"1.90kg";43581.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce 940MX";"Windows 10";"2.3kg";43637.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"No OS";"2.2kg";29251.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"2.3kg";44223.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Nvidia GeForce 940MX";"No OS";"2.2kg";33514.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"2TB HDD";"Intel HD Graphics 620";"No OS";"2.2kg";27653.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"4GB";"256GB SSD";"Intel UHD Graphics 620";"Windows 10";"1.8kg";44170.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"4GB";"500GB HDD";"Intel HD Graphics 620";"Windows 10";"2.05kg";36497.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"256GB SSD";"Intel UHD Graphics 620";"Windows 10";"2.05kg";39374.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 6500U 2.5GHz";"16GB";"1.0TB Hybrid";"AMD Radeon R7 M360";"Windows 10";"2.5kg";58555.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 6500U 2.5GHz";"4GB";"1.0TB Hybrid";"Intel HD Graphics 520";"Windows 7";"2.32kg";43956.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 6500U 2.5GHz";"8GB";"1.0TB Hybrid";"AMD Radeon R5 M330";"Windows 7";"2.32kg";47686.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"4GB";"1TB HDD";"Intel HD Graphics 620";"Windows 10";"1.85kg";41506.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"4GB";"1TB HDD";"Nvidia GeForce 920MX";"Windows 10";"2.2kg";42571.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"6GB";"256GB SSD";"Nvidia GeForce 940MX";"Windows 10";"2.2kg";42038.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"1TB HDD";"Nvidia GeForce 920MX";"No OS";"2.2kg";36497.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"1TB HDD";"Nvidia GeForce 940MX";"No OS";"2.2kg";35113.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"1TB HDD";"Nvidia GeForce 940MX";"No OS";"2.2kg";37776.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7820HQ 2.9GHz";"16GB";"512GB SSD";"Nvidia Quadro M2200M";"Windows 10";"2.5kg";130483.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7820HQ 2.9GHz";"8GB";"256GB SSD";"Nvidia Quadro M2200M";"Windows 10";"2.67kg";111356.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"256GB SSD";"Intel UHD Graphics 620";"Windows 10";"2.05kg";46887.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"256GB SSD";"Intel UHD Graphics 620";"Windows 10";"2.17kg";47894.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Pentium Quad Core N4200 1.1GHz";"4GB";"128GB SSD";"Intel HD Graphics 505";"Windows 10";"2.2kg";18595.0
+"Lenovo";"Notebook";15.6;"Full HD 1920x1080";"Intel Pentium Quad Core N4200 1.1GHz";"4GB";"500GB HDD";"Intel HD Graphics 505";"Windows 10";"2.2kg";18329.0
+"Lenovo";"Notebook";15.6;"IPS Panel 4K Ultra HD 3840x2160";"Intel Xeon E3-1535M v6 3.1GHz";"32GB";"1TB SSD";"Nvidia Quadro M2200M";"Windows 10";"2.5kg";261019.0
+"Lenovo";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i5 6300HQ 2.3GHz";"4GB";"1TB HDD";"Nvidia GeForce GTX 950M";"Windows 10";"2.3kg";52055.0
+"Lenovo";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i5 6300HQ 2.3GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 960M";"Windows 10";"2.6kg";42038.0
+"Lenovo";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"1TB HDD";"Intel HD Graphics 620";"Windows 10";"2.3kg";45324.0
+"Lenovo";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"No OS";"2.3kg";30530.0
+"Lenovo";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.95kg";74060.0
+"Lenovo";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"2.3kg";48539.0
+"Lenovo";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Nvidia GeForce 940MX";"Windows 10";"2.3kg";53919.0
+"Lenovo";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"512GB SSD";"Intel HD Graphics 620";"Windows 10";"1.95kg";104589.0
+"Lenovo";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 6500U 2.5GHz";"8GB";"1TB HDD";"Nvidia GeForce 940MX";"Windows 10";"2.2kg";35645.0
+"Lenovo";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 6600U 2.6GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"2.3kg";81466.0
+"Lenovo";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 6700HQ 2.6GHz";"8GB";"1TB HDD";"Nvidia GeForce GTX 960M";"Windows 10";"2.6kg";47899.0
+"Lenovo";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Intel HD Graphics 630";"Windows 10";"1.95kg";58449.0
+"Lenovo";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"512GB SSD";"Intel HD Graphics 620";"Windows 10";"1.99kg";92122.0
+"Lenovo";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"256GB SSD";"AMD Radeon RX 550";"Windows 10";"2.1kg";65511.0
+"Lenovo";"Notebook";15.6;"Touchscreen 1366x768";"Intel Core i7 8550U 1.8GHz";"12GB";"1TB HDD";"Intel HD Graphics 620";"Windows 10";"2.2kg";32448.0
+"Lenovo";"Notebook";17.3;"1600x900";"AMD A4-Series 7210 2.2GHz";"4GB";"500GB HDD";"AMD Radeon R3";"Windows 10";"2.8kg";20194.0
+"Lenovo";"Notebook";17.3;"1600x900";"AMD A6-Series 9220 2.5GHz";"8GB";"1TB HDD";"AMD Radeon R4";"Windows 10";"2.8kg";27653.0
+"Lenovo";"Notebook";17.3;"1600x900";"AMD A8-Series 7410 2.2GHz";"4GB";"128GB SSD";"AMD Radeon R5";"Windows 10";"2.6kg";26054.0
+"Lenovo";"Notebook";17.3;"1600x900";"Intel Core i3 6006U 2GHz";"4GB";"1TB HDD";"Intel HD Graphics 520";"Windows 10";"2.8kg";26054.0
+"Lenovo";"Notebook";17.3;"1600x900";"Intel Core i5 6200U 2.3GHz";"8GB";"1.0TB HDD";"AMD Radeon R5 M330";"Windows 10";"3.0kg";35112.0
+"Lenovo";"Notebook";17.3;"1600x900";"Intel Core i5 7200U 2.5GHz";"4GB";"1TB HDD";"Nvidia GeForce 920MX";"Windows 10";"2.79kg";31382.0
+"Lenovo";"Notebook";17.3;"1600x900";"Intel Core i5 7200U 2.5GHz";"6GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 940MX";"Windows 10";"2.8kg";38309.0
+"Lenovo";"Notebook";17.3;"1600x900";"Intel Core i5 7200U 2.5GHz";"6GB";"1TB HDD";"Nvidia GeForce GTX 940M";"Windows 10";"5.8kg";34579.0
+"Lenovo";"Notebook";17.3;"1600x900";"Intel Core i5 7200U 2.5GHz";"8GB";"1TB HDD";"Intel HD Graphics 620";"No OS";"2.8kg";28718.0
+"Lenovo";"Notebook";17.3;"1600x900";"Intel Core i5 7200U 2.5GHz";"8GB";"1TB HDD";"Nvidia GeForce GTX 940MX";"No OS";"2.8kg";31382.0
+"Lenovo";"Notebook";17.3;"1600x900";"Intel Core i5 8250U 1.6GHz";"8GB";"256GB SSD";"Nvidia GeForce MX150";"No OS";"2.8kg";37190.0
+"Lenovo";"Notebook";17.3;"1600x900";"Intel Core i7 7500U 2.7GHz";"6GB";"128GB SSD +  1TB HDD";"Nvidia GeForce 940MX";"Windows 10";"2.8kg";45768.0
+"Lenovo";"Notebook";17.3;"1600x900";"Intel Core i7 7500U 2.7GHz";"6GB";"128GB SSD +  1TB HDD";"Nvidia GeForce 940MX";"Windows 10";"2.8kg";50563.0
+"Lenovo";"Notebook";17.3;"Full HD 1920x1080";"Intel Core i3 6006U 2GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"No OS";"2.8kg";28186.0
+"Lenovo";"Notebook";17.3;"Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"2TB HDD";"Nvidia GeForce MX150";"No OS";"2.8kg";45235.0
+"Lenovo";"Notebook";17.3;"IPS Panel 4K Ultra HD 3840x2160";"Intel Core i7 6820HQ 2.7GHz";"16GB";"512GB SSD";"Nvidia Quadro 3000M";"Windows 7";"2.4kg";158136.0
+"Lenovo";"Notebook";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"256GB SSD";"Nvidia Quadro M620M";"Windows 10";"3.4kg";159787.0
+"Lenovo";"Notebook";24.0;"Full HD 1920x1080";"Intel Core i5 6200U 2.3GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 7";"2.02kg";71396.0
+"Lenovo";"Notebook";25.6;"IPS Panel Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"256GB SSD +  1TB HDD";"AMD Radeon RX 550";"Windows 10";"2.1kg";60979.0
+"Lenovo";"Notebook";35.6;"1366x768";"AMD E-Series E2-9000 2.2GHz";"4GB";"128GB SSD";"AMD Radeon R2 Graphics";"Windows 10";"2.2kg";18595.0
+"Lenovo";"Notebook";35.6;"Full HD 1920x1080";"Intel Core i3 6006U 2GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"Windows 10";"2.2kg";21792.0
+"Lenovo";"Ultrabook";12.5;"IPS Panel 1366x768";"Intel Core i5 6200U 2.3GHz";"8GB";"180GB SSD";"Intel HD Graphics 520";"Windows 10";"1.3kg";58555.0
+"Lenovo";"Ultrabook";12.5;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i7 6500U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.3kg";91295.0
+"Lenovo";"Ultrabook";12.5;"IPS Panel Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.36kg";76138.0
+"Lenovo";"Ultrabook";12.5;"IPS Panel Full HD 1920x1080";"Intel Core i5 7300U 2.6GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.36kg";93773.0
+"Lenovo";"Ultrabook";12.5;"IPS Panel Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"16GB";"512GB SSD";"Intel HD Graphics 620";"Windows 10";"1.36kg";95798.0
+"Lenovo";"Ultrabook";12.5;"IPS Panel Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.36kg";84396.0
+"Lenovo";"Ultrabook";12.5;"IPS Panel Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.36kg";87912.0
+"Lenovo";"Ultrabook";12.5;"IPS Panel Touchscreen 2560x1440";"Intel Core M 6Y75 1.2GHz";"8GB";"512GB SSD";"Intel HD Graphics 515";"Windows 10";"0.99kg";74539.0
+"Lenovo";"Ultrabook";14.0;"Full HD 1920x1080";"Intel Core i7 6600U 2.6GHz";"12GB";"512GB SSD";"Intel HD Graphics 520";"Windows 7";"1.4kg";122491.0
+"Lenovo";"Ultrabook";14.0;"Full HD 1920x1080";"Intel Core i7 6600U 2.6GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 7";"1.7kg";79867.0
+"Lenovo";"Ultrabook";14.0;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"16GB";"512GB SSD";"Intel HD Graphics 620";"Windows 10";"1.7kg";122491.0
+"Lenovo";"Ultrabook";14.0;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.32kg";99048.0
+"Lenovo";"Ultrabook";14.0;"IPS Panel 2560x1440";"Intel Core i7 7500U 2.7GHz";"16GB";"1TB SSD";"Intel HD Graphics 620";"Windows 10";"1.13kg";139860.0
+"Lenovo";"Ultrabook";14.0;"IPS Panel 2560x1440";"Intel Core i7 7500U 2.7GHz";"8GB";"512GB SSD";"Intel HD Graphics 620";"Windows 10";"1.13kg";121585.0
+"Lenovo";"Ultrabook";14.0;"IPS Panel Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB Flash Storage";"Intel HD Graphics 620";"Windows 10";"1.13kg";99900.0
+"Lenovo";"Ultrabook";14.0;"IPS Panel Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.32kg";79867.0
+"Lenovo";"Ultrabook";14.0;"IPS Panel Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.32kg";95851.0
+"Lenovo";"Ultrabook";14.0;"IPS Panel Full HD 1920x1080";"Intel Core i7 6600U 2.6GHz";"12GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"8.4kg";89138.0
+"Lenovo";"Ultrabook";14.0;"IPS Panel Full HD 1920x1080";"Intel Core i7 6600U 2.6GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.7kg";79334.0
+"Lenovo";"Ultrabook";14.0;"IPS Panel Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"16GB";"512GB SSD";"Intel HD Graphics 620";"Windows 10";"1.14kg";130536.0
+"Lenovo";"Ultrabook";14.0;"IPS Panel Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB Flash Storage";"Intel HD Graphics 620";"Windows 10";"1.13kg";109171.0
+"Lenovo";"Ultrabook";14.0;"IPS Panel Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"512GB SSD";"Intel HD Graphics 620";"Windows 10";"1.13kg";133147.0
+"Lenovo";"Ultrabook";14.0;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"256GB SSD";"Nvidia GeForce GT 940MX";"Windows 10";"1.96kg";101392.0
+"Lenovo";"Ultrabook";14.0;"IPS Panel Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"256GB SSD";"AMD Radeon RX 550";"Windows 10";"1.75kg";64756.0
+"Lenovo";"Ultrabook";14.0;"IPS Panel Full HD 2560x1440";"Intel Core i7 7700HQ 2.8GHz";"8GB";"512GB SSD";"Nvidia GeForce GT 940MX";"Windows 10";"1.7kg";103524.0
+"Lenovo";"Ultrabook";14.0;"IPS Panel Quad HD+ 2560x1440";"Intel Core i7 6500U 2.5GHz";"64GB";"512GB SSD";"Intel HD Graphics 520";"Windows 10";"1.17kg";89865.0
+"Lenovo";"Ultrabook";14.0;"IPS Panel Quad HD+ 2560x1440";"Intel Core i7 6600U 2.6GHz";"12GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.4kg";98995.0
+"Lenovo";"Ultrabook";14.0;"IPS Panel Quad HD+ 2560x1440";"Intel Core i7 6600U 2.6GHz";"16GB";"512GB SSD";"Intel HD Graphics 520";"Windows 10";"1.1kg";111835.0
+"Lenovo";"Ultrabook";15.6;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"6GB";"256GB SSD";"Nvidia GeForce 920M";"Windows 10";"1.54kg";44276.0
+"Lenovo";"Ultrabook";24.0;"2560x1440";"Intel Core i7 7500U 2.7GHz";"24GB";"512GB SSD";"Intel HD Graphics 620";"Windows 10";"1.32kg";126913.0
+"Lenovo";"Workstation";15.6;"Full HD 1920x1080";"Intel Core i7 6500U 2.5GHz";"16GB";"512GB SSD";"Nvidia Quadro M520M";"Windows 7";"2.18kg";98835.0
+"Lenovo";"Workstation";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"512GB SSD";"Nvidia Quadro M1200";"Windows 10";"2.67kg";102564.0
+"Lenovo";"Workstation";15.6;"IPS Panel 4K Ultra HD 3840x2160";"Intel Core i7 7600U 2.8GHz";"16GB";"1TB SSD";"Nvidia Quadro M520M";"Windows 10";"2.5kg";175771.0
+"Lenovo";"Workstation";15.6;"IPS Panel 4K Ultra HD 3840x2160";"Intel Core i7 7600U 2.8GHz";"16GB";"512GB SSD";"Nvidia GeForce 940MX";"Windows 10";"2.3kg";130270.0
+"LG";"Ultrabook";14.0;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"512GB SSD";"Intel HD Graphics 620";"Windows 10";"0.98kg";101179.0
+"LG";"Ultrabook";15.6;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i7 7500U 2.7GHz";"16GB";"512GB SSD";"Intel HD Graphics 620";"Windows 10";"1.08kg";111835.0
+"LG";"Ultrabook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"8GB";"512GB SSD";"Intel HD Graphics 620";"Windows 10";"1.09kg";122491.0
+"Mediacom";"2 in 1 Convertible";11.6;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Celeron Dual Core N3350 1.1GHz";"4GB";"32GB SSD";"Intel HD Graphics 500";"Windows 10";"1.16kg";15931.0
+"Mediacom";"Notebook";13.3;"IPS Panel Full HD 1920x1080";"Intel Atom x5-Z8350 1.44GHz";"4GB";"32GB Flash Storage";"Intel HD Graphics";"Windows 10";"1.35kg";13587.0
+"Mediacom";"Notebook";13.3;"IPS Panel Full HD 1920x1080";"Intel Celeron Quad Core N3450 1.1GHz";"4GB";"32GB SSD";"Intel HD Graphics 500";"Windows 10";"1.2kg";19661.0
+"Mediacom";"Notebook";14.0;"Full HD 1920x1080";"Intel Atom x5-Z8350 1.44GHz";"2GB";"32GB Flash Storage";"Intel HD Graphics";"Windows 10";"1.4kg";12734.0
+"Mediacom";"Notebook";14.0;"Full HD 1920x1080";"Intel Atom x5-Z8350 1.44GHz";"4GB";"32GB SSD";"Intel HD Graphics";"Windows 10";"1.4kg";13267.0
+"Mediacom";"Notebook";14.0;"IPS Panel Full HD 1920x1080";"Intel Celeron Quad Core N3450 1.1GHz";"4GB";"32GB SSD";"Intel HD Graphics 500";"Windows 10";"1.45kg";20726.0
+"Mediacom";"Notebook";14.0;"IPS Panel Full HD 1920x1200";"Intel Atom Z8350 1.92GHz";"4GB";"32GB HDD";"Intel HD Graphics 400";"Windows 10";"1.4kg";14120.0
+"Microsoft";"Ultrabook";13.5;"Touchscreen 2256x1504";"Intel Core i5 7200U 2.5GHz";"4GB";"128GB SSD";"Intel HD Graphics 620";"Windows 10 S";"1.252kg";58022.0
+"Microsoft";"Ultrabook";13.5;"Touchscreen 2256x1504";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10 S";"1.252kg";71396.0
+"Microsoft";"Ultrabook";13.5;"Touchscreen 2256x1504";"Intel Core i7 7600U 2.8GHz";"8GB";"256GB SSD";"Intel Iris Plus Graphics 640";"Windows 10 S";"1.252kg";99520.0
+"Microsoft";"Ultrabook";13.5;"Touchscreen 2256x1504";"Intel Core i7 7660U 2.5GHz";"16GB";"512GB SSD";"Intel Iris Plus Graphics 640";"Windows 10 S";"1.25kg";137942.0
+"Microsoft";"Ultrabook";13.5;"Touchscreen 2256x1504";"Intel Core M m3-7Y30 2.2GHz";"4GB";"128GB SSD";"Intel HD Graphics 615";"Windows 10 S";"1.252kg";52694.0
+"Microsoft";"Ultrabook";33.5;"Touchscreen 2256x1504";"Intel Core i7 7660U 2.5GHz";"8GB";"256GB SSD";"Intel Iris Plus Graphics 640";"Windows 10 S";"1.25kg";95851.0
+"MSI";"Gaming";14.0;"Full HD 1920x1080";"Intel Core i7 6700HQ 2.6GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 970M";"Windows 10";"1.7kg";94253.0
+"MSI";"Gaming";14.0;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"1.6kg";100753.0
+"MSI";"Gaming";15.6;"4K Ultra HD 3840x2160";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  2TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"1.8kg";122491.0
+"MSI";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i5 7300HQ 2.5GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050";"Windows 10";"2.2kg";58022.0
+"MSI";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i5 7300HQ 2.5GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050";"Windows 10";"2.2kg";59669.0
+"MSI";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i5 7300HQ 2.5GHz";"8GB";"256GB SSD";"Nvidia GeForce GTX 1050";"Windows 10";"2.2kg";53169.0
+"MSI";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i5 7300HQ 2.5GHz";"8GB";"256GB SSD";"Nvidia GeForce GTX 1050";"Windows 10";"2.2kg";54758.0
+"MSI";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i5 7300HQ 2.5GHz";"8GB";"256GB SSD";"Nvidia GeForce GTX 1050";"Windows 10";"2.4kg";63883.0
+"MSI";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i7 6700HQ 2.6GHz";"16GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 970M";"Windows 10";"1.91kg";114732.0
+"MSI";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i7 6700HQ 2.6GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"1.8kg";102778.0
+"MSI";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i7 6700HQ 2.6GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"2.94kg";96917.0
+"MSI";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i7 6700HQ 2.6GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"2.2kg";78648.0
+"MSI";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i7 6700HQ 2.6GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 960M";"Windows 10";"2.3kg";62285.0
+"MSI";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i7 6700HQ 2.6GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 960M";"Windows 10";"2.4kg";65482.0
+"MSI";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050";"Windows 10";"2.4kg";68945.0
+"MSI";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050 Ti";"Windows 10";"2.2kg";69211.0
+"MSI";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"1.8kg";111594.0
+"MSI";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1070";"Windows 10";"2.94kg";120832.0
+"MSI";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  2TB HDD";"Nvidia GeForce GTX 1070";"Windows 10";"1.8kg";119428.0
+"MSI";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050";"Windows 10";"2.2kg";61219.0
+"MSI";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050";"Windows 10";"2.2kg";63883.0
+"MSI";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050";"Windows 10";"2.4kg";60889.0
+"MSI";"Gaming";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050 Ti";"Windows 10";"2.2kg";63500.0
+"MSI";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"1TB HDD";"Nvidia GeForce GTX 1050";"Windows 10";"2.2kg";44702.0
+"MSI";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"2.4kg";95851.0
+"MSI";"Gaming";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1070";"Windows 10";"2.8kg";111835.0
+"MSI";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i5 7300HQ 2.5GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050";"Windows 10";"2.7kg";58342.0
+"MSI";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 6700HQ 2.6GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 960M";"Windows 10";"2.9kg";80517.0
+"MSI";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 6700HQ 2.6GHz";"8GB";"256GB SSD";"Nvidia GeForce GTX 965M";"Windows 10";"2.6kg";85195.0
+"MSI";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 6820HK 2.7GHz";"16GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 970M";"Windows 10";"4.14kg";117163.0
+"MSI";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 6820HK 2.7GHz";"16GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 980M";"Windows 10";"4.5kg";125155.0
+"MSI";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 6820HQ 2.7GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 980M";"Windows 10";"3.78kg";127819.0
+"MSI";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050 Ti";"Windows 10";"2.7kg";79537.0
+"MSI";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050 Ti";"Windows 10";"2.7kg";85195.0
+"MSI";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"2.43kg";109166.0
+"MSI";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"2.7kg";85142.0
+"MSI";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"2.8kg";100700.0
+"MSI";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1070";"Windows 10";"2.8kg";119827.0
+"MSI";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1070";"Windows 10";"3.78kg";133147.0
+"MSI";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD +  2TB HDD";"Nvidia GeForce GTX 1070";"Windows 10";"2.43kg";130483.0
+"MSI";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"512GB SSD +  1TB HDD";"Nvidia GeForce GTX 1070";"Windows 10";"2.9kg";128672.0
+"MSI";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"512GB SSD +  1TB HDD";"Nvidia GeForce GTX 1070";"Windows 10";"4.14kg";133147.0
+"MSI";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050";"Windows 10";"2.7kg";63500.0
+"MSI";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050 Ti";"Windows 10";"2.7kg";71848.0
+"MSI";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"2.7kg";75072.0
+"MSI";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"2.7kg";79216.0
+"MSI";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"256GB SSD";"Nvidia GeForce GTX 1050 Ti";"Windows 10";"2.7kg";71875.0
+"MSI";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"8GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050 Ti";"Windows 10";"2.7kg";63883.0
+"MSI";"Gaming";17.3;"Full HD 1920x1080";"Intel Core i7 7820HK 2.9GHz";"16GB";"512GB SSD +  1TB HDD";"Nvidia GeForce GTX 1070";"Windows 10";"4.14kg";145402.0
+"MSI";"Gaming";17.3;"IPS Panel 4K Ultra HD 3840x2160";"Intel Core i7 6700HQ 2.6GHz";"16GB";"512GB SSD +  2TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"2.43kg";141139.0
+"MSI";"Gaming";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 6700HQ 2.6GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 1060";"Windows 10";"2.43kg";103843.0
+"MSI";"Gaming";17.3;"IPS Panel Full HD 1920x1080";"Intel Core i7 6820HK 2.7GHz";"16GB";"256GB SSD +  1TB HDD";"Nvidia GeForce GTX 980M";"Windows 10";"3.78kg";82352.0
+"MSI";"Gaming";18.4;"Full HD 1920x1080";"Intel Core i7 6920HQ 2.9GHz";"32GB";"512GB SSD +  1TB HDD";"Nvidia GTX 980 SLI";"Windows 10";"4.4kg";149131.0
+"Razer";"Gaming";14.0;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"1TB SSD";"Nvidia GeForce GTX 1060";"Windows 10";"1.95kg";186427.0
+"Razer";"Gaming";14.0;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"256GB SSD";"Nvidia GeForce GTX 1060";"Windows 10";"1.95kg";138475.0
+"Razer";"Gaming";14.0;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"512GB SSD";"Nvidia GeForce GTX 1060";"Windows 10";"1.95kg";154459.0
+"Razer";"Gaming";17.3;"4K Ultra HD / Touchscreen 3840x2160";"Intel Core i7 7820HK 2.9GHz";"32GB";"1TB SSD";"Nvidia GeForce GTX 1080";"Windows 10";"3.49kg";324955.0
+"Razer";"Gaming";17.3;"4K Ultra HD / Touchscreen 3840x2160";"Intel Core i7 7820HK 2.9GHz";"32GB";"512GB SSD";"Nvidia GeForce GTX 1080";"Windows 10";"3.49kg";292987.0
+"Razer";"Ultrabook";12.5;"IPS Panel 4K Ultra HD / Touchscreen 3840x2160";"Intel Core i7 7500U 2.5GHz";"16GB";"512GB SSD";"Intel HD Graphics 620";"Windows 10";"1.29kg";95851.0
+"Razer";"Ultrabook";12.5;"Touchscreen / 4K Ultra HD 3840x2160";"Intel Core i7 6500U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.25kg";54826.0
+"Samsung";"2 in 1 Convertible";12.3;"IPS Panel Touchscreen 2400x1600";"Samsung Cortex A72&A53 2.0GHz";"4GB";"32GB Flash Storage";"ARM Mali T860 MP4";"Chrome OS";"1.15kg";35112.0
+"Samsung";"2 in 1 Convertible";15.0;"Full HD / Touchscreen 1920x1080";"Intel Core i7 7500U 2.7GHz";"16GB";"256GB SSD";"AMD Radeon 540";"Windows 10";"1.71kg";95851.0
+"Samsung";"Netbook";11.6;"1366x768";"Intel Celeron Dual Core N3060 1.6GHz";"4GB";"16GB Flash Storage";"Intel HD Graphics 400";"Chrome OS";"1.15kg";14333.0
+"Samsung";"Notebook";15.6;"Full HD 1920x1080";"Intel Core i7 7700HQ 2.8GHz";"16GB";"128GB SSD +  1TB HDD";"Nvidia GeForce GTX 1050";"Windows 10";"2.5kg";90523.0
+"Samsung";"Ultrabook";13.3;"Full HD / Touchscreen 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.31kg";85195.0
+"Samsung";"Ultrabook";13.3;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"0.81kg";79867.0
+"Samsung";"Ultrabook";13.3;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"16GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"0.81kg";87859.0
+"Samsung";"Ultrabook";15.0;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"16GB";"256GB SSD";"Nvidia GeForce 940MX";"Windows 10";"1.23kg";98515.0
+"Samsung";"Ultrabook";15.0;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.17kg";90523.0
+"Toshiba";"Notebook";13.3;"1366x768";"Intel Core i5 6200U 2.3GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.5kg";64469.0
+"Toshiba";"Notebook";13.3;"Full HD 1920x1080";"Intel Core i5 6200U 2.3GHz";"4GB";"128GB SSD";"Intel HD Graphics 520";"Windows 10";"1.2kg";63670.0
+"Toshiba";"Notebook";13.3;"Full HD 1920x1080";"Intel Core i5 6200U 2.3GHz";"4GB";"128GB SSD";"Intel HD Graphics 520";"Windows 7";"1.2kg";63670.0
+"Toshiba";"Notebook";13.3;"Full HD 1920x1080";"Intel Core i5 6200U 2.3GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.2kg";64629.0
+"Toshiba";"Notebook";13.3;"Full HD 1920x1080";"Intel Core i5 6200U 2.3GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 7";"1.2kg";77789.0
+"Toshiba";"Notebook";13.3;"Full HD 1920x1080";"Intel Core i5 6300U 2.4GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.2kg";81785.0
+"Toshiba";"Notebook";13.3;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"4GB";"128GB SSD";"Intel HD Graphics 620";"Windows 10";"1.05kg";68465.0
+"Toshiba";"Notebook";13.3;"Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.05kg";78588.0
+"Toshiba";"Notebook";13.3;"IPS Panel Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.05kg";89085.0
+"Toshiba";"Notebook";13.3;"IPS Panel Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.5kg";51842.0
+"Toshiba";"Notebook";14.0;"1366x768";"Intel Core i5 6200U 2.3GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"Windows 10";"1.75kg";48752.0
+"Toshiba";"Notebook";14.0;"1366x768";"Intel Pentium Dual Core 4405U 2.1GHz";"4GB";"128GB SSD";"Intel HD Graphics 510";"Windows 10";"1.75kg";26587.0
+"Toshiba";"Notebook";14.0;"Full HD 1920x1080";"Intel Core i5 6200U 2.3GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.95kg";62871.0
+"Toshiba";"Notebook";14.0;"IPS Panel 1366x768";"Intel Core i5 6200U 2.3GHz";"4GB";"128GB SSD";"Intel HD Graphics 520";"Windows 10";"1.75kg";54346.0
+"Toshiba";"Notebook";14.0;"IPS Panel Full HD / Touchscreen 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"1.25kg";81785.0
+"Toshiba";"Notebook";14.0;"IPS Panel Full HD 1920x1080";"Intel Core i5 6200U 2.3GHz";"4GB";"128GB SSD";"Intel HD Graphics 520";"Windows 10";"1.47kg";58875.0
+"Toshiba";"Notebook";14.0;"IPS Panel Full HD 1920x1080";"Intel Core i5 6200U 2.3GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.47kg";79388.0
+"Toshiba";"Notebook";15.6;"1366x768";"Intel Core i3 6006U 2.2GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"Windows 10";"2.1kg";23817.0
+"Toshiba";"Notebook";15.6;"1366x768";"Intel Core i3 6100U 2.1GHz";"4GB";"128GB SSD";"Intel HD Graphics 520";"Windows 10";"2.1kg";26534.0
+"Toshiba";"Notebook";15.6;"1366x768";"Intel Core i3 7100U 2.4GHz";"4GB";"500GB HDD";"Intel HD Graphics 620";"Windows 10";"2.0kg";35645.0
+"Toshiba";"Notebook";15.6;"1366x768";"Intel Core i3 7100U 2.4GHz";"4GB";"500GB HDD";"Intel HD Graphics 620";"Windows 10";"5.4kg";26054.0
+"Toshiba";"Notebook";15.6;"1366x768";"Intel Core i5 6200U 2.3GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"Windows 10";"2.1kg";32075.0
+"Toshiba";"Notebook";15.6;"1366x768";"Intel Core i5 6200U 2.3GHz";"4GB";"500GB HDD";"Intel HD Graphics 520";"Windows 10";"2.1kg";41559.0
+"Toshiba";"Notebook";15.6;"1366x768";"Intel Core i5 6200U 2.3GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"2.2kg";59621.0
+"Toshiba";"Notebook";15.6;"1366x768";"Intel Core i5 7200U 2.5GHz";"8GB";"128GB SSD";"Intel HD Graphics 620";"Windows 10";"2.0kg";42252.0
+"Toshiba";"Notebook";15.6;"1366x768";"Intel Core i7 6500U 2.5GHz";"8GB";"500GB HDD";"Nvidia GeForce 930M";"Windows 10";"2.2kg";43264.0
+"Toshiba";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"2.0kg";50244.0
+"Toshiba";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"2.0kg";67027.0
+"Toshiba";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"500GB HDD";"Intel HD Graphics 620";"Windows 10";"2.0kg";45821.0
+"Toshiba";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"500GB HDD";"Intel HD Graphics 620";"Windows 10";"2.0kg";56690.0
+"Toshiba";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 6500U 2.5GHz";"16GB";"256GB SSD";"Nvidia GeForce 930M";"Windows 10";"2.4kg";75924.0
+"Toshiba";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 6500U 2.5GHz";"16GB";"512GB SSD";"Nvidia GeForce 930M";"Windows 10";"2.4kg";74752.0
+"Toshiba";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 6500U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"2.2kg";74539.0
+"Toshiba";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 6500U 2.5GHz";"8GB";"256GB SSD";"Nvidia GeForce 930M";"Windows 10";"2.2kg";55572.0
+"Toshiba";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"256GB SSD";"Intel HD Graphics 620";"Windows 10";"2.0kg";73953.0
+"Toshiba";"Ultrabook";12.5;"Full HD / Touchscreen 1920x1080";"Intel Core i7 7500U 2.7GHz";"8GB";"512GB SSD";"Intel HD Graphics 620";"Windows 10";"1.1kg";95372.0
+"Toshiba";"Ultrabook";13.3;"1366x768";"Intel Core i5 6200U 2.3GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.2kg";58342.0
+"Toshiba";"Ultrabook";13.3;"Full HD / Touchscreen 1920x1080";"Intel Core i7 6500U 2.5GHz";"16GB";"512GB SSD";"Intel HD Graphics 520";"Windows 10";"1.36kg";100007.0
+"Toshiba";"Ultrabook";13.3;"Full HD / Touchscreen 1920x1080";"Intel Core i7 7500U 2.7GHz";"32GB";"512GB SSD";"Intel HD Graphics 620";"Windows 10";"1.05kg";149131.0
+"Toshiba";"Ultrabook";13.3;"Full HD 1920x1080";"Intel Core i5 6200U 2.3GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.2kg";84716.0
+"Toshiba";"Ultrabook";13.3;"Full HD 1920x1080";"Intel Core i7 6500U 2.5GHz";"16GB";"512GB SSD";"Intel HD Graphics 520";"Windows 10";"1.2kg";93081.0
+"Toshiba";"Ultrabook";13.3;"Full HD 1920x1080";"Intel Core i7 6500U 2.5GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.2kg";72621.0
+"Toshiba";"Ultrabook";13.3;"Full HD 1920x1080";"Intel Core i7 7500U 2.7GHz";"16GB";"512GB SSD";"Intel HD Graphics 620";"Windows 10";"1.05kg";118602.0
+"Toshiba";"Ultrabook";14.0;"1366x768";"Intel Core i5 7200U 2.5GHz";"4GB";"128GB SSD";"Intel HD Graphics 620";"Windows 10";"1.25kg";58076.0
+"Toshiba";"Ultrabook";14.0;"Full HD / Touchscreen 1920x1080";"Intel Core i7 7500U 2.7GHz";"16GB";"512GB SSD";"Intel HD Graphics 620";"Windows 10";"1.24kg";99368.0
+"Toshiba";"Ultrabook";14.0;"IPS Panel Full HD 1920x1080";"Intel Core i7 6600U 2.6GHz";"16GB";"512GB SSD";"Nvidia GeForce 930M";"Windows 10";"1.47kg";93986.0
+"Toshiba";"Ultrabook";14.0;"IPS Panel Full HD 1920x1080";"Intel Core i7 6600U 2.6GHz";"8GB";"256GB SSD";"Intel HD Graphics 520";"Windows 10";"1.47kg";91908.0
+"Vero";"Notebook";13.3;"Full HD 1920x1080";"Intel Atom X5-Z8350 1.44GHz";"4GB";"32GB Flash Storage";"Intel HD Graphics 400";"Windows 10";"1.35kg";10443.0
+"Vero";"Notebook";14.0;"1366x768";"Intel Atom X5-Z8350 1.44GHz";"2GB";"32GB Flash Storage";"Intel HD Graphics 400";"Windows 10";"1.45kg";11232.0
+"Vero";"Notebook";14.0;"1920x1080";"Intel Celeron Dual Core N3350 1.1GHz";"4GB";"32GB Flash Storage";"Intel HD Graphics 500";"Windows 10";"1.22kg";10811.0
+"Vero";"Notebook";14.0;"IPS Panel Full HD 1920x1080";"Intel Celeron Dual Core N3350 1.1GHz";"4GB";"32GB Flash Storage";"Intel HD Graphics 500";"Windows 10";"1.3kg";13853.0
+"Xiaomi";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i5 8250U 1.6GHz";"8GB";"256GB SSD";"Nvidia GeForce MX150";"No OS";"1.95kg";63883.0
+"Xiaomi";"Notebook";15.6;"IPS Panel Full HD 1920x1080";"Intel Core i7 8550U 1.8GHz";"16GB";"256GB SSD";"Nvidia GeForce MX150";"No OS";"1.95kg";74590.0
+"Xiaomi";"Ultrabook";13.3;"IPS Panel Full HD 1920x1080";"Intel Core i5 6200U 2.3GHz";"8GB";"256GB SSD";"Nvidia GeForce 940MX";"Windows 10";"1.28kg";49817.0
+"Xiaomi";"Ultrabook";13.3;"IPS Panel Full HD 1920x1080";"Intel Core i5 7200U 2.5GHz";"8GB";"256GB SSD";"Nvidia GeForce MX150";"No OS";"1.3kg";53275.0

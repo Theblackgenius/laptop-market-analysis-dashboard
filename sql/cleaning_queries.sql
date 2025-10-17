@@ -1,0 +1,110 @@
+## CHECK TABLE AT FIRST 
+SELECT * 
+FROM laptopdata;
+
+## CREATE A STAGING TABLE
+CREATE TABLE l_data_staging_1
+LIKE laptopdata;
+
+## COPY DATA TO THE STAGING TABLE
+INSERT INTO l_data_staging_1
+SELECT *
+FROM laptopdata;
+
+## CHECK THE NEW TABLE
+SELECT * FROM l_data_staging_1;
+
+
+## CHECK FOR DUPLICATES
+SELECT *,
+ROW_NUMBER() OVER(PARTITION BY Company, TypeName, Inches, ScreenResolution, `Cpu`, Ram, `Memory`, Gpu, OpSys, Weight, Price) NUM
+FROM l_data_staging_1
+ORDER BY NUM DESC;
+
+## CREATE A SECOND STAGING TABLE TO KEEP THE FILTERED DATASET
+CREATE TABLE staging_2
+LIKE l_data_staging_1;
+
+ALTER TABLE staging_2
+ADD COLUMN NUM INT;
+
+
+## REMOVE DUPLICATES
+INSERT INTO staging_2
+WITH DUPES AS
+(SELECT *,
+ROW_NUMBER() OVER(PARTITION BY Company, TypeName, Inches, ScreenResolution, `Cpu`, Ram, `Memory`, Gpu, OpSys, Weight, Price) NUM
+FROM l_data_staging_1
+ORDER BY NUM DESC
+)
+SELECT * 
+FROM DUPES;
+
+DELETE
+FROM staging_2
+WHERE NUM > 1;
+
+UPDATE staging_2
+SET Price = CEIL(Price);
+
+
+SELECT *
+FROM staging_2;
+
+
+## REMOVE REDUNDANT COLUMNS
+ALTER TABLE staging_2
+DROP COLUMN `Unnamed: 0`,
+DROP COLUMN NUM;
+
+
+## DATA EXPLORATION AND CLEANING
+SELECT DISTINCT(Company)
+FROM staging_2;
+
+SELECT DISTINCT(TypeName)
+FROM staging_2;
+
+SELECT DISTINCT(Inches)
+FROM staging_2;
+
+SELECT DISTINCT(ScreenResolution)
+FROM staging_2;
+
+SELECT DISTINCT(`Cpu`)
+FROM staging_2;
+
+SELECT DISTINCT(Ram)
+FROM staging_2;
+
+SELECT DISTINCT(`Memory`)
+FROM staging_2;
+
+SELECT DISTINCT(Gpu)
+FROM staging_2;
+
+SELECT DISTINCT(OpSys)
+FROM staging_2;
+
+SELECT DISTINCT(Weight)
+FROM staging_2;
+
+SELECT DISTINCT(Price)
+FROM staging_2;
+
+
+## PRICES PER COMPANY
+SELECT Company, CEIL(AVG(Price)) AVERAGE_PRICE, MIN(Price) MIN_PRICE, MAX(Price) MAX_PRICE
+FROM staging_2
+GROUP BY Company;
+
+
+## TEN MOST EXPENSIVE PER COMPANY
+WITH POS AS
+(
+SELECT Company, Price, RANK() OVER(PARTITION BY Company ORDER BY Price DESC) Ranking
+FROM staging_2
+)
+SELECT *
+FROM POS
+WHERE Ranking <= 10;
